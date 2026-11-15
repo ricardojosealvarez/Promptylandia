@@ -225,6 +225,17 @@ serve(async (req) => {
 
   try {
     switch (payload.action) {
+      case 'savePromptWithIas': {
+        const prompt = sanitizePrompt(payload.prompt)
+        if (!Array.isArray(payload.ias) || payload.ias.length < 1 || payload.ias.length > 100) throw new Error('Invalid IAs')
+        const ias = [...new Set(payload.ias.map((ia: unknown) => normalizeText(ia, 'ia', 80).toUpperCase()))]
+        if (ias.includes('MULTIPLES')) throw new Error('Invalid IA')
+        const id = payload.id == null ? null : requirePositiveId(payload.id)
+        return serviceFetch('rpc/save_prompt_with_ias', {
+          method: 'POST',
+          body: JSON.stringify({p_id: id, p_prompt: prompt, p_ias: ias}),
+        })
+      }
       case 'checkAdmin':
         return json({ok: true})
 
@@ -269,20 +280,11 @@ serve(async (req) => {
         })
 
       case 'createPrompt': {
-        const prompt = sanitizePrompt(payload.prompt)
-        return serviceFetch('prompts', {
-          method: 'POST',
-          body: JSON.stringify(prompt),
-        })
+        return text('Actualiza la aplicación antes de guardar prompts', 409)
       }
 
       case 'updatePrompt': {
-        const id = requirePositiveId(payload.id)
-        const prompt = sanitizePrompt(payload.prompt)
-        return serviceFetch(`prompts?id=eq.${id}`, {
-          method: 'PATCH',
-          body: JSON.stringify(prompt),
-        })
+        return text('Actualiza la aplicación antes de guardar prompts', 409)
       }
 
       case 'deletePrompt': {
@@ -298,13 +300,7 @@ serve(async (req) => {
       }
 
       case 'importPrompts': {
-        if (!Array.isArray(payload.prompts)) throw new Error('Invalid prompts')
-        if (payload.prompts.length < 1 || payload.prompts.length > 100) throw new Error('Invalid prompts length')
-        const prompts = payload.prompts.map(sanitizePrompt)
-        return serviceFetch('prompts', {
-          method: 'POST',
-          body: JSON.stringify(prompts),
-        })
+        return text('Actualiza la aplicación antes de importar prompts', 409)
       }
 
       default:

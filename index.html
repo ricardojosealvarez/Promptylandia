@@ -333,7 +333,7 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
   <div class="tab" id="tab-users" onclick="requireUsersAdmin()">Usuarios</div>
   <div class="topbar-right">
     <div class="record-count">Total: <span id="totalCount">…</span></div>
-<button class="version-button" id="versionButton" type="button" onclick="openReleaseNotes()" aria-haspopup="dialog">v1.21.0</button>
+<button class="version-button" id="versionButton" type="button" onclick="openReleaseNotes()" aria-haspopup="dialog">v1.22.0</button>
   </div>
 </div>
 
@@ -601,11 +601,11 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
 <div class="toast" id="toast"></div>
 
 <script src="scripts/postgrest-search.js"></script>
-<script src="scripts/release-notes-1.18.0.js?v=1.21.0"></script>
+<script src="scripts/release-notes-1.18.0.js?v=1.22.0"></script>
 <script src="scripts/prompt-novelty.js"></script>
-<script src="scripts/import-actions.js?v=1.21.0"></script>
+<script src="scripts/import-actions.js?v=1.22.0"></script>
 <script src="scripts/prompt-suggestions.js?v=1.18.0"></script>
-<script src="scripts/featured-novelty.js?v=1.14.3"></script>
+<script src="scripts/featured-novelty.js?v=1.22.0"></script>
 <script src="scripts/auth-session.js"></script>
 <script>
 // ── CONFIG (reemplaza con tus valores) ────────────────────────────
@@ -640,6 +640,7 @@ let authExpiryTimer = null;
 
 // ── HELPERS ───────────────────────────────────────────────────────
 function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function renderIaTags(ias){return (ias||[]).map(ia=>'<span class="tag ti">'+esc(ia)+'</span>').join(' ');}
 function tok(t){ return t.toLowerCase().trim().split(/\s+/).filter(x=>x.length>1); }
 function hl(text,tokens){
   if(!tokens.length) return esc(text);
@@ -826,14 +827,14 @@ async function loadMeta(){
     while(!done){
       const start=page*1000, end=start+999;
       const rows = await sbFetch(
-        'prompts?select=categoria,subcategoria,ia&order=categoria.asc,subcategoria.asc,ia.asc',
+        'prompt_catalog?select=categoria,subcategoria,ias&order=categoria.asc,subcategoria.asc,id.asc',
         {headers:{'Range':start+'-'+end,'Prefer':''}}, false
       );
       if(!rows||!rows.length){ done=true; break; }
       rows.forEach(r=>{
-        const cat=norm(r.categoria), sub=norm(r.subcategoria), ia=norm(r.ia);
+        const cat=norm(r.categoria), sub=norm(r.subcategoria);
         if(cat){ catsSet.add(cat); }
-        if(ia){  iasSet.add(ia);  }
+        (r.ias||[]).forEach(ia=>iasSet.add(norm(ia)));
         if(cat && sub){
           if(!subMap[cat]) subMap[cat]=new Set();
           subMap[cat].add(sub);
@@ -949,7 +950,7 @@ function renderFeaturedNovelty(){
       '<div class="card-main">'+
         '<div class="cell"><span class="clabel">Categoría</span><span class="tag tc">'+esc(rec.categoria)+'</span></div>'+
         '<div class="cell"><span class="clabel">Subcategoría</span><span class="tag ts">'+esc(rec.subcategoria)+'</span></div>'+
-        '<div class="cell"><span class="clabel">IA</span><span class="tag ti">'+esc(rec.ia)+'</span></div>'+
+        '<div class="cell"><span class="clabel">IA</span><span>'+renderIaTags(rec.ias)+'</span></div>'+
         '<div class="cell"><span class="clabel">Nombre</span><span class="cval nm">'+esc(rec.nombre)+'</span>'+(rec.contribuidor?'<span class="contributor-credit">Por '+esc(rec.contribuidor)+'</span>':'')+'</div>'+
         '<div class="cell"><span class="clabel">Prompt</span><span class="cval pr">'+esc(rec.prompt)+'</span></div>'+
         '<button class="btn-ver" id="featuredPromptButton" onclick="toggleFeaturedPrompt()">&#x25BC; Ver</button>'+
@@ -1570,10 +1571,10 @@ async function runSearch(){
 
   try{
     // Build DB filter — OR across all meaningful tokens for max recall
-    let q='prompts?select=*';
+    let q='prompt_catalog?select=*';
     if(fc) q+='&categoria=eq.'+encodeURIComponent(fc);
     if(fs) q+='&subcategoria=eq.'+encodeURIComponent(fs);
-    if(fi) q+='&ia=eq.'+encodeURIComponent(fi);
+    if(fi) q+='&ias=cs.'+encodeURIComponent('{'+JSON.stringify(fi)+'}');
     if(premium) q+='&premium=eq.true';
     if(recent) q+='&updated_at=gte.'+encodeURIComponent(recentCutoff);
 
@@ -1650,7 +1651,7 @@ function renderSearchResults(){
       '<div class="card-main">'+
         '<div class="cell"><span class="clabel">Categoría</span><span class="tag tc">'+esc(rec.categoria)+'</span></div>'+
         '<div class="cell"><span class="clabel">Subcategoría</span><span class="tag ts">'+esc(rec.subcategoria)+'</span></div>'+
-        '<div class="cell"><span class="clabel">IA</span><span class="tag ti">'+esc(rec.ia)+'</span></div>'+
+        '<div class="cell"><span class="clabel">IA</span><span>'+renderIaTags(rec.ias)+'</span></div>'+
         '<div class="cell"><span class="clabel">Nombre</span><span class="cval nm">'+hl(rec.nombre,_sTokens.n)+'</span>'+(rec.contribuidor?'<span class="contributor-credit">Por '+esc(rec.contribuidor)+'</span>':'')+'</div>'+
         '<div class="cell"><span class="clabel">Prompt</span><span class="cval pr">'+hl(rec.prompt,allT)+'</span></div>'+
         '<button class="btn-ver" id="pb-'+i+'" onclick="togglePrompt('+i+')">&#x25BC; Ver</button>'+
@@ -1733,10 +1734,10 @@ async function loadEditPage(page){
         fi=document.getElementById('ef-ia').value,
         fq=document.getElementById('ef-q').value.trim();
   try{
-    let q='prompts?select=*';
+    let q='prompt_catalog?select=*';
     if(fc) q+='&categoria=eq.'+encodeURIComponent(fc);
     if(fs) q+='&subcategoria=eq.'+encodeURIComponent(fs);
-    if(fi) q+='&ia=eq.'+encodeURIComponent(fi);
+    if(fi) q+='&ias=cs.'+encodeURIComponent('{'+JSON.stringify(fi)+'}');
     if(fq) q+='&nombre=ilike.'+encodeURIComponent('%'+fq+'%');
     q+='&order=id.asc';
     const countRes=await authenticatedFetch(SUPABASE_URL+'/rest/v1/'+q,{
@@ -1769,7 +1770,7 @@ function renderEditRows(rows, offset=0){
       '<td><span class="row-num" title="ID interno: '+r.id+'">'+pos+'</span></td>'+
       '<td class="td-cat">'+esc(r.categoria)+'</td>'+
       '<td class="td-sub">'+esc(r.subcategoria)+'</td>'+
-      '<td class="td-ia">'+esc((r.ia||'').toUpperCase()===MULTIPLE_IA?'Multiples':r.ia)+'</td>'+
+      '<td class="td-ia">'+renderIaTags(r.ias)+'</td>'+
       '<td class="td-nombre">'+esc(r.nombre)+'</td>'+
       '<td>'+esc(r.contribuidor||'')+'</td>'+
       '<td class="td-premium">'+(r.premium?'<span class="premium-badge">SI</span>':'<span class="tag">NO</span>')+'</td>'+
@@ -1783,17 +1784,7 @@ function renderEditRows(rows, offset=0){
 }
 
 // Safe wrappers that retrieve row data from cache by index
-async function openModalByIdx(i){
-  const row=_editRowCache[i];
-  if(!row) return;
-  try{
-    const siblings=await sbFetch(buildSamePromptQuery(row,'id,ia'),{headers:{'Range':'0-1000','Prefer':''}},false);
-    openModal({...row,iaValues:[...new Set((siblings||[]).map(item=>item.ia))]});
-  } catch(e){
-    if(handleAuthError(e)) return;
-    toast('No se pudieron cargar las IAs del prompt: '+e.message,true);
-  }
-}
+function openModalByIdx(i){ const row=_editRowCache[i]; if(row) openModal({...row,iaValues:row.ias}); }
 function askDeleteByIdx(i){
   const r=_editRowCache[i];
   askDelete(r.id, r.nombre);
@@ -1966,34 +1957,10 @@ async function saveModal(){
       toast('✓ Propuesta enviada.');
       return;
     }
-    const expandedPrompts=ias.map(promptIa=>({...promptData,ia:promptIa}));
-    if(editingId){
-      const selectedRow=_editRowCache.find(row=>row.id===editingId);
-      const existingIaRows=selectedRow ? await sbFetch(buildSamePromptQuery(selectedRow,'id,ia'),{headers:{'Range':'0-1000','Prefer':''}},false) : [];
-      const existingByIa=new Map((existingIaRows||[]).map(row=>[row.ia.toUpperCase(),row.id]));
-      const retainedIds=[];
-      const addedPrompts=[];
-      expandedPrompts.forEach(expanded=>{
-        const existingId=existingByIa.get(expanded.ia);
-        if(existingId) retainedIds.push({id:existingId,ia:expanded.ia});
-        else addedPrompts.push(expanded);
-      });
-      for(const retained of retainedIds){
-        await sbFetch('prompts?id=eq.'+retained.id,{method:'PATCH',body:JSON.stringify({...promptData,ia:retained.ia}),prefer:'return=minimal'},true);
-      }
-      if(addedPrompts.length) await sbFetch('prompts',{method:'POST',body:JSON.stringify(addedPrompts),prefer:'return=minimal'},true);
-      const removeIds=(existingIaRows||[]).filter(row=>!ias.includes(row.ia.toUpperCase())).map(row=>row.id);
-      if(removeIds.length) await sbFetch('prompts?id=in.('+removeIds.join(',')+')',{method:'DELETE',prefer:'return=minimal'},true);
-      toast('✓ Entrada actualizada.');
-      refreshNewPromptCount();
-    } else {
-      await sbFetch('prompts',{method:'POST',body:JSON.stringify(expandedPrompts),prefer:'return=minimal'},true);
-      toast('✓ Entrada añadida.');
-      // Update total count
-      const c=parseInt(document.getElementById('totalCount').textContent.replace(/[^0-9]/g,''))||0;
-      document.getElementById('totalCount').textContent=(c+expandedPrompts.length).toLocaleString('es-ES');
-      refreshNewPromptCount();
-    }
+    await callProxyAction({action:'savePromptWithIas',id:editingId,prompt:{...promptData,ia:ias[0]},ias});
+    toast(editingId?'✓ Entrada actualizada.':'✓ Entrada añadida.');
+    refreshTotalCount();
+    refreshNewPromptCount();
     closeModal();
     loadEditPage(editCurrentPage);
   } catch(e){
@@ -2039,10 +2006,10 @@ async function askRangeDelete(){
         fs=document.getElementById('ef-sub').value,
         fi=document.getElementById('ef-ia').value,
         fq=document.getElementById('ef-q').value.trim();
-  let q='prompts?select=id';
+  let q='prompt_catalog?select=id';
   if(fc) q+='&categoria=eq.'+encodeURIComponent(fc);
   if(fs) q+='&subcategoria=eq.'+encodeURIComponent(fs);
-  if(fi) q+='&ia=eq.'+encodeURIComponent(fi);
+  if(fi) q+='&ias=cs.'+encodeURIComponent('{'+JSON.stringify(fi)+'}');
   if(fq) q+='&nombre=ilike.'+encodeURIComponent('%'+fq+'%');
   q+='&order=id.asc';
   try{
@@ -2163,7 +2130,7 @@ async function processImportBuffer(buffer,filename){
   try{
     let page=0, pageSize=1000, done=false;
     while(!done){
-      const data=await sbFetch('prompts?select=id,nombre,categoria,subcategoria,ia,prompt,notas&order=id.asc',
+      const data=await sbFetch('prompt_catalog?select=id,nombre,categoria,subcategoria,ia,ias,prompt,notas&order=id.asc',
         {headers:{'Range':page*pageSize+'-'+(page*pageSize+pageSize-1),'Prefer':''},prefer:''},true);
       if(!data||data.length===0){done=true;}
       else{existingPrompts.push(...data);
@@ -2176,32 +2143,19 @@ async function processImportBuffer(buffer,filename){
   let updated=0;
   let deleted=0;
   const BATCH=100;
-  for(let i=0;i<plan.inserts.length;i+=BATCH){
-    const batch=plan.inserts.slice(i,i+BATCH);
-    try{
-      await sbFetch('prompts',{method:'POST',body:JSON.stringify(batch),prefer:'return=minimal'},true);
-      added+=batch.length;
-    } catch(e){
-      if(handleAuthError(e)) return;
-      errors.push('Error insertando lote: '+e.message);
-    }
+  const groupedInserts=new Map();
+  plan.inserts.forEach(item=>{
+    const key=JSON.stringify([item.categoria,item.subcategoria,item.nombre,item.prompt]);
+    if(!groupedInserts.has(key)) groupedInserts.set(key,{prompt:item,ias:[]});
+    groupedInserts.get(key).ias.push(item.ia);
+  });
+  for(const item of groupedInserts.values()){
+    try{ await callProxyAction({action:'savePromptWithIas',id:null,prompt:item.prompt,ias:item.ias}); added++; }
+    catch(e){ if(handleAuthError(e)) return; errors.push('Error insertando "'+item.prompt.nombre+'": '+e.message); }
   }
   for(const update of plan.updates){
-    try{
-      for(const retained of update.retainedUpdates||[{id:update.id,prompt:update.prompt}]){
-        await sbFetch('prompts?id=eq.'+retained.id,{method:'PATCH',body:JSON.stringify(retained.prompt),prefer:'return=minimal'},true);
-      }
-      if(update.additionalPrompts.length){
-        await sbFetch('prompts',{method:'POST',body:JSON.stringify(update.additionalPrompts),prefer:'return=minimal'},true);
-        added+=update.additionalPrompts.length;
-      }
-      const removeIds=update.removeIds||[];
-      if(removeIds.length) await sbFetch('prompts?id=in.('+removeIds.join(',')+')',{method:'DELETE',prefer:'return=minimal'},true);
-      updated++;
-    } catch(e){
-      if(handleAuthError(e)) return;
-      errors.push('Fila '+update.rowNumber+': error actualizando "'+update.oldName+'": '+e.message);
-    }
+    try{ await callProxyAction({action:'savePromptWithIas',id:update.id,prompt:update.prompt,ias:update.targetIas}); updated++; }
+    catch(e){ if(handleAuthError(e)) return; errors.push('Fila '+update.rowNumber+': error actualizando "'+update.oldName+'": '+e.message); }
   }
   if(bajaSheetName){
     const bajaRows=XLSX.utils.sheet_to_json(wb.Sheets[bajaSheetName],{defval:''});

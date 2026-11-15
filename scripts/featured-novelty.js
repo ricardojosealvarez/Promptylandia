@@ -6,10 +6,10 @@
 })(typeof window !== 'undefined' ? window : globalThis, () => {
   const buildCandidateQuery = (cutoff = '') => {
     const recentFilter = cutoff ? `&updated_at=gte.${encodeURIComponent(cutoff)}` : '';
-    return `prompts?select=id&premium=eq.true${recentFilter}&order=id.asc`;
+    return `prompt_catalog?select=id&premium=eq.true${recentFilter}&order=id.asc`;
   };
 
-  const buildPromptQuery = (id) => `prompts?select=*&id=eq.${id}&limit=1`;
+  const buildPromptQuery = (id) => `prompt_catalog?select=*&id=eq.${id}&limit=1`;
 
   const pickRandomIndex = (total, random = Math.random) => {
     if (!Number.isInteger(total) || total < 1) return -1;

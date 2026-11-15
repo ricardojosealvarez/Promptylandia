@@ -9,7 +9,12 @@ test('la versión actual coincide con la nota más reciente', () => {
 test('las notas se ordenan de la versión más reciente a la más antigua', () => {
   const versions = getReleaseNotes().map(({version}) => version);
 
-  assert.deepEqual(versions.slice(0, 4), ['1.18.0', '1.17.1', '1.17.0', '1.16.0']);
+  const parsed = versions.map(version => version.split('.').map(Number));
+  for (let i = 1; i < parsed.length; i++) {
+    const left = parsed[i - 1];
+    const right = parsed[i];
+    assert.ok(left[0] > right[0] || (left[0] === right[0] && (left[1] > right[1] || (left[1] === right[1] && left[2] > right[2]))));
+  }
 });
 
 test('cada versión tiene fecha ISO y al menos una mejora', () => {

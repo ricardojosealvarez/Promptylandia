@@ -1,0 +1,7153 @@
+[
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Emprendimiento",
+    "nombre": "Abogado del diablo para startups",
+    "ids": [
+      26320,
+      31024,
+      31025,
+      31026,
+      31027,
+      31028
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Adaptador de contenido entre plataformas",
+    "ids": [
+      30835,
+      32355,
+      32356,
+      32357,
+      32358,
+      32359
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Aprendizaje de habilidades",
+    "nombre": "Adopción profesional de IA en 30 días",
+    "ids": [
+      30890,
+      31161,
+      31162,
+      31163,
+      31164,
+      31165
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Copywriting",
+    "nombre": "Afilador de CTA",
+    "ids": [
+      30836,
+      32360,
+      32361,
+      32362,
+      32363,
+      32364
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Gestión de proyectos",
+    "nombre": "Agenda detallada para reuniones de equipo",
+    "ids": [
+      25602,
+      31131,
+      31132,
+      31133,
+      31134,
+      31135
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Agradecimiento a la Comunidad",
+    "ids": [
+      29119,
+      31903,
+      31904,
+      31905,
+      31906,
+      31907
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Diseño y Multimedia",
+    "subcategoria": "Edición de imagen",
+    "nombre": "Añadir efecto 4K a una foto",
+    "ids": [
+      30643,
+      32264,
+      32265,
+      32266,
+      32267,
+      32268
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Diseño y Multimedia",
+    "subcategoria": "Edición de imagen",
+    "nombre": "Añadir efecto anime a una foto",
+    "ids": [
+      30699,
+      32280,
+      32281,
+      32282,
+      32283,
+      32284
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Diseño y Multimedia",
+    "subcategoria": "Edición de imagen",
+    "nombre": "Añadir efecto GTA a una foto",
+    "ids": [
+      30694,
+      32198,
+      32199,
+      32200,
+      32201,
+      32202
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Diseño y Multimedia",
+    "subcategoria": "Edición de imagen",
+    "nombre": "Añadir efecto LEGO a una foto",
+    "ids": [
+      30697,
+      32270,
+      32271,
+      32272,
+      32273,
+      32274
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Diseño y Multimedia",
+    "subcategoria": "Edición de imagen",
+    "nombre": "Añadir efecto Minecraft a una foto",
+    "ids": [
+      30695,
+      32203,
+      32204,
+      32205,
+      32206,
+      32207
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Finanzas",
+    "nombre": "Análisis de desviaciones presupuestarias",
+    "ids": [
+      30894,
+      31181,
+      31182,
+      31183,
+      31184,
+      31185
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Análisis de tiempos de reserva",
+    "ids": [
+      25897,
+      31251,
+      31252,
+      31253,
+      31254,
+      31255
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Autoconocimiento",
+    "nombre": "Análisis personal y libros transformadores",
+    "ids": [
+      30506,
+      32287,
+      32288,
+      32289,
+      32290,
+      32291
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Análisis de datos",
+    "nombre": "Analista de datos",
+    "ids": [
+      29228,
+      31848,
+      31849,
+      31850,
+      31851,
+      31852
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SEO",
+    "nombre": "Ángulos expertos poco explorados",
+    "ids": [
+      30201,
+      32113,
+      32114,
+      32115,
+      32116,
+      32117
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Anuncio Facebook con humor",
+    "ids": [
+      29111,
+      32023,
+      32024,
+      32025,
+      32026,
+      32027
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Anuncio Facebook con reciprocidad",
+    "ids": [
+      29110,
+      32018,
+      32019,
+      32020,
+      32021,
+      32022
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Anuncio Facebook contrarian de nicho",
+    "ids": [
+      29113,
+      32033,
+      32034,
+      32035,
+      32036,
+      32037
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Anuncio Facebook para hito de marca",
+    "ids": [
+      29112,
+      32028,
+      32029,
+      32030,
+      32031,
+      32032
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Docencia",
+    "nombre": "Arquitecto de cursos online",
+    "ids": [
+      25238,
+      31236,
+      31237,
+      31238,
+      31239,
+      31240
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Análisis",
+    "nombre": "Arquitecto de decisiones",
+    "ids": [
+      25558,
+      31241,
+      31242,
+      31243,
+      31244,
+      31245
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Ingeniería de sistemas",
+    "nombre": "Arquitecto de tecnología de la información",
+    "ids": [
+      29222,
+      31963,
+      31964,
+      31965,
+      31966,
+      31967
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Emprendimiento",
+    "nombre": "Arquitecto lean de startup por etapas",
+    "ids": [
+      27832,
+      31065,
+      31066,
+      31067
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE",
+      "PERPLEXITY",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Blogging",
+    "nombre": "Artículo de blog SEO en HTML o Markdown",
+    "ids": [
+      30700,
+      31121,
+      31122,
+      31123,
+      31124,
+      31125
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Finanzas",
+    "nombre": "Asesor financiero personal",
+    "ids": [
+      30648,
+      30929,
+      30930,
+      30931,
+      30932,
+      30933
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Diseño web",
+    "nombre": "Asistencia interfaz botones ocultables",
+    "ids": [
+      29210,
+      31703,
+      31704,
+      31705,
+      31706,
+      31707
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Imágenes / Vídeo",
+    "subcategoria": "YouTube / Vídeo",
+    "nombre": "Asistente de Creación de Video con IA",
+    "ids": [
+      26323,
+      31331
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Asistente integral de viajes con expediente maestro",
+    "ids": [
+      30859,
+      30977
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Ciencia y Tecnología",
+    "subcategoria": "Hojas de Cálculo",
+    "nombre": "Atajos de Excel para usuarios avanzados",
+    "ids": [
+      30451,
+      32238,
+      32239,
+      32240,
+      32241,
+      32242
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Análisis",
+    "nombre": "Auditor crítico de ideas y razonamiento",
+    "ids": [
+      27810,
+      31008,
+      31009,
+      31010,
+      31011,
+      31012
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Auditoría",
+    "nombre": "Auditoría de despliegue de IA",
+    "ids": [
+      30839,
+      32385,
+      32386,
+      32387,
+      32388,
+      32389
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Ocio y Entretenimiento",
+    "subcategoria": "Videojuegos",
+    "nombre": "Auditoría de juego con tétrada de Schell",
+    "ids": [
+      25382,
+      31111,
+      31112,
+      31113,
+      31114,
+      31115
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Imágenes / Vídeo",
+    "subcategoria": "YouTube / Vídeo",
+    "nombre": "Auditoría de retención y hooks",
+    "ids": [
+      30800,
+      32329
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Auditoría y rediseño operativo del equipo",
+    "ids": [
+      25653,
+      31246,
+      31247,
+      31248,
+      31249,
+      31250
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Investigación de mercado",
+    "nombre": "Benchmark competitivo de sector",
+    "ids": [
+      26533,
+      31378,
+      31379,
+      31380,
+      31381,
+      31382
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Copywriting",
+    "nombre": "Borrador de estudio de caso",
+    "ids": [
+      26269,
+      31311,
+      31312,
+      31313,
+      31314,
+      31315
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo de software",
+    "nombre": "Bot de Telegram/Slack con Python",
+    "ids": [
+      28759,
+      30914,
+      30915,
+      30916,
+      30917,
+      30918
+    ],
+    "ias": [
+      "CHATGPT",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Buscador de códigos y ofertas hoteleras",
+    "ids": [
+      26558,
+      31433,
+      31434,
+      31435,
+      31436,
+      31437
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Buscador de diversión gratis",
+    "ids": [
+      26422,
+      31353,
+      31354,
+      31355,
+      31356,
+      31357
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Buscador de habitaciones con la tarifa más baja",
+    "ids": [
+      26556,
+      31423,
+      31424,
+      31425,
+      31426,
+      31427
+    ],
+    "ias": [
+      "CHATGPT",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Calculadora de presupuesto de viaje",
+    "ids": [
+      26425,
+      31368,
+      31369,
+      31370,
+      31371,
+      31372
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Campaña con modelo MOMENT",
+    "ids": [
+      29106,
+      31998,
+      31999,
+      32000,
+      32001,
+      32002
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Campaña con modelo PULL",
+    "ids": [
+      29108,
+      32008,
+      32009,
+      32010,
+      32011,
+      32012
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Características Únicas",
+    "ids": [
+      29142,
+      31513,
+      31514,
+      31515,
+      31516,
+      31517
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Celebración de un Dato Curioso",
+    "ids": [
+      29130,
+      31958,
+      31959,
+      31960,
+      31961,
+      31962
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Ciberseguridad",
+    "nombre": "Checklist de auditoría de seguridad web",
+    "ids": [
+      26849,
+      31191,
+      31192,
+      31193,
+      31194,
+      31195
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Escritura Creativa",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Cirujano de párrafos",
+    "ids": [
+      30834,
+      32350,
+      32351,
+      32352,
+      32353,
+      32354
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Aprendizaje de habilidades",
+    "nombre": "Coach adaptativo de habilidades",
+    "ids": [
+      26368,
+      30998,
+      30999,
+      31000,
+      31001,
+      31002
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Coach de productividad personal",
+    "ids": [
+      30461,
+      30919,
+      30920,
+      30921,
+      30922,
+      30923
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Colaboración con Influencers",
+    "ids": [
+      29124,
+      31928,
+      31929,
+      31930,
+      31931,
+      31932
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Comparación Clara",
+    "ids": [
+      29135,
+      31478,
+      31479,
+      31480,
+      31481,
+      31482
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Escritura Creativa",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Comparador y fusión de versiones",
+    "ids": [
+      30837,
+      32365,
+      32366,
+      32367,
+      32368,
+      32369
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Diseño y Multimedia",
+    "subcategoria": "Edición de imagen",
+    "nombre": "Comparativa visual fiel antes y después",
+    "ids": [
+      26701,
+      31086,
+      31087,
+      31088,
+      31089,
+      31090
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Diseño gráfico",
+    "nombre": "Composición publicitaria premium de logotipo",
+    "ids": [
+      30857,
+      30975
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Conectar lo que ya sé",
+    "ids": [
+      30569,
+      32254,
+      32255,
+      32256,
+      32257,
+      32258
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Consejos para el Éxito",
+    "ids": [
+      29129,
+      31953,
+      31954,
+      31955,
+      31956,
+      31957
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Programación",
+    "nombre": "Consola de JavaScript",
+    "ids": [
+      29227,
+      31833,
+      31834,
+      31835,
+      31836,
+      31837
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Ciencia y Tecnología",
+    "subcategoria": "Hojas de Cálculo",
+    "nombre": "Constructor de cadenas IF en Excel",
+    "ids": [
+      30450,
+      32233,
+      32234,
+      32235,
+      32236,
+      32237
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo web",
+    "nombre": "Constructor de landing pages",
+    "ids": [
+      30212,
+      31216,
+      31217,
+      31218,
+      31219,
+      31220
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Resumen",
+    "nombre": "Constructor de resúmenes",
+    "ids": [
+      26258,
+      31266,
+      31267,
+      31268,
+      31269,
+      31270
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Diseño web",
+    "nombre": "Consultor de diseño web",
+    "ids": [
+      29225,
+      31728,
+      31729,
+      31730,
+      31731,
+      31732
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Marketing de producto",
+    "nombre": "Consultor de marketing digital",
+    "ids": [
+      29229,
+      31853,
+      31854,
+      31855,
+      31856,
+      31857
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Contenido Colaborativo",
+    "ids": [
+      29155,
+      31568,
+      31569,
+      31570,
+      31571,
+      31572
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Creación de contenido",
+    "nombre": "Contenido con arquitectura de participación",
+    "ids": [
+      29107,
+      32003,
+      32004,
+      32005,
+      32006,
+      32007
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Creación de contenido",
+    "nombre": "Contenido con modelo PESO",
+    "ids": [
+      29102,
+      31978,
+      31979,
+      31980,
+      31981,
+      31982
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Creación de contenido",
+    "nombre": "Contenido con modelo RACE",
+    "ids": [
+      29109,
+      32013,
+      32014,
+      32015,
+      32016,
+      32017
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Marketing de producto",
+    "nombre": "Contenido con océano azul",
+    "ids": [
+      29105,
+      31993,
+      31994,
+      31995,
+      31996,
+      31997
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Creación de contenido",
+    "nombre": "Contenido con pirámide invertida",
+    "ids": [
+      29103,
+      31983,
+      31984,
+      31985,
+      31986,
+      31987
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Creación de contenido",
+    "nombre": "Contenido con viaje del héroe",
+    "ids": [
+      29104,
+      31988,
+      31989,
+      31990,
+      31991,
+      31992
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Contenido Educativo",
+    "ids": [
+      29117,
+      31898,
+      31899,
+      31900,
+      31901,
+      31902
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SEO",
+    "nombre": "Contenido satélite para autoridad temática",
+    "ids": [
+      30198,
+      32153,
+      32154,
+      32155,
+      32156,
+      32157
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Documentación técnica",
+    "nombre": "Contrato de API",
+    "ids": [
+      26262,
+      31326,
+      31327,
+      31328,
+      31329,
+      31330
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Análisis de datos",
+    "nombre": "Convertidor de Excel a insights",
+    "ids": [
+      30452,
+      32243,
+      32244,
+      32245,
+      32246,
+      32247
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Corrección de ángulo desfavorable",
+    "ids": [
+      30849,
+      30944,
+      30945,
+      30946,
+      30947,
+      30948
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Corrección de peinado",
+    "ids": [
+      30850,
+      30949,
+      30950,
+      30951,
+      30952,
+      30953
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Escritura Creativa",
+    "subcategoria": "Autores",
+    "nombre": "Crea personajes detallados para novelas",
+    "ids": [
+      27434,
+      31213,
+      31214,
+      31215
+    ],
+    "ias": [
+      "CHATGPT",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Creación de un reel viral",
+    "ids": [
+      26365,
+      31332
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Creación de un selfie de grupo",
+    "ids": [
+      30698,
+      32275,
+      32276,
+      32277,
+      32278,
+      32279
+    ],
+    "ias": [
+      "CHATGPT",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Análisis",
+    "nombre": "Crítica creativa sin perder identidad",
+    "ids": [
+      30892,
+      31176,
+      31177,
+      31178,
+      31179,
+      31180
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Escritura Creativa",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Crítica editorial orientada al abandono",
+    "ids": [
+      25576,
+      31076,
+      31077,
+      31078,
+      31079,
+      31080
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Análisis de datos",
+    "nombre": "Cuadro de mando ejecutivo del negocio",
+    "ids": [
+      25670,
+      31039,
+      31040,
+      31041,
+      31042,
+      31043
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Cuando es imposible hacer todo",
+    "ids": [
+      30410,
+      32178,
+      32179,
+      32180,
+      32181,
+      32182
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Meta-Prompt",
+    "subcategoria": "Análisis",
+    "nombre": "Debate verificado de tres roles",
+    "ids": [
+      29242,
+      32292,
+      32293,
+      32294,
+      32295,
+      32296
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Decodificador del examinador",
+    "ids": [
+      30185,
+      32103,
+      32104,
+      32105,
+      32106,
+      32107
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Demostración en Vivo",
+    "ids": [
+      29147,
+      31538,
+      31539,
+      31540,
+      31541,
+      31542
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Desafío o Concurso",
+    "ids": [
+      29122,
+      31918,
+      31919,
+      31920,
+      31921,
+      31922
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo de software",
+    "nombre": "Desarrollador de software full-stack",
+    "ids": [
+      29217,
+      32068,
+      32069,
+      32070,
+      32071,
+      32072
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Diseño web",
+    "nombre": "Desarrollador de UI/UX",
+    "ids": [
+      29226,
+      31763,
+      31764,
+      31765,
+      31766,
+      31767
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo web",
+    "nombre": "Desarrollador Frontend Senior",
+    "ids": [
+      29208,
+      31673,
+      31674,
+      31675,
+      31676,
+      31677
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Destacar el Valor",
+    "ids": [
+      29141,
+      31508,
+      31509,
+      31510,
+      31511,
+      31512
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Detector de lagunas ocultas",
+    "ids": [
+      30568,
+      32259,
+      32260,
+      32261,
+      32262,
+      32263
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Detrás de Escena Auténtico",
+    "ids": [
+      29131,
+      31973,
+      31974,
+      31975,
+      31976,
+      31977
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Día de Concienciación o Causa Social",
+    "ids": [
+      29126,
+      31938,
+      31939,
+      31940,
+      31941,
+      31942
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SOPs",
+    "nombre": "Diagnóstico y optimización de procesos",
+    "ids": [
+      27889,
+      31034,
+      31035,
+      31036,
+      31037,
+      31038
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Diseño web",
+    "nombre": "Diseñador de SVG",
+    "ids": [
+      29218,
+      32073,
+      32074,
+      32075,
+      32076,
+      32077
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email / Comunicación",
+    "nombre": "Editor de newsletter semanal",
+    "ids": [
+      28587,
+      32375,
+      32376,
+      32377,
+      32378,
+      32379
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Escritura Creativa",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Editor final adaptativo antes de publicar",
+    "ids": [
+      26376,
+      31333,
+      31334,
+      31335,
+      31336,
+      31337
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Educación Continua",
+    "ids": [
+      29157,
+      31593,
+      31594,
+      31595,
+      31596,
+      31597
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Diseño y Multimedia",
+    "subcategoria": "Edición de imagen",
+    "nombre": "Efecto MS Paint en foto",
+    "ids": [
+      30696,
+      32208,
+      32209,
+      32210,
+      32211,
+      32212
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Ejercicios o Tutoriales Prácticos",
+    "ids": [
+      29153,
+      31563,
+      31564,
+      31565,
+      31566,
+      31567
+    ],
+    "ias": [
+      "CHATGPT",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Legal / Cumplimiento",
+    "subcategoria": "Contratos",
+    "nombre": "El Buscador de Letra Pequeña",
+    "ids": [
+      26528,
+      31403,
+      31404,
+      31405,
+      31406,
+      31407
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Legal / Cumplimiento",
+    "subcategoria": "Contratos",
+    "nombre": "El Comparador de Contratos",
+    "ids": [
+      26530,
+      31413,
+      31414,
+      31415,
+      31416,
+      31417
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "El Horario Basado en tu Energía",
+    "ids": [
+      30409,
+      32223,
+      32224,
+      32225,
+      32226,
+      32227
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "El mejor momento para reservar",
+    "ids": [
+      26424,
+      31363,
+      31364,
+      31365,
+      31366,
+      31367
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Legal / Cumplimiento",
+    "subcategoria": "Contratos",
+    "nombre": "El Negociador de Cláusulas",
+    "ids": [
+      26529,
+      31408,
+      31409,
+      31410,
+      31411,
+      31412
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Traducción y Lingüística",
+    "subcategoria": "Seguridad / Legal",
+    "nombre": "El Traductor Legal",
+    "ids": [
+      26527,
+      31393,
+      31394,
+      31395,
+      31396,
+      31397
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Eliminar personas del fondo",
+    "ids": [
+      30851,
+      30954,
+      30955,
+      30956,
+      30957,
+      30958
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email actualización de producto",
+    "ids": [
+      29191,
+      31798,
+      31799,
+      31800,
+      31801,
+      31802
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email agradecimiento con recompensa",
+    "ids": [
+      29181,
+      31748,
+      31749,
+      31750,
+      31751,
+      31752
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email anuncio de evento o lanzamiento",
+    "ids": [
+      29182,
+      31753,
+      31754,
+      31755,
+      31756,
+      31757
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email carrito abandonado con incentivo",
+    "ids": [
+      29184,
+      31723,
+      31724,
+      31725,
+      31726,
+      31727
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email con testimonios reales",
+    "ids": [
+      29192,
+      31803,
+      31804,
+      31805,
+      31806,
+      31807
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email contenido valioso a suscriptores",
+    "ids": [
+      29183,
+      31758,
+      31759,
+      31760,
+      31761,
+      31762
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email cumpleaños o aniversario",
+    "ids": [
+      29190,
+      31793,
+      31794,
+      31795,
+      31796,
+      31797
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email de cambios importantes",
+    "ids": [
+      29185,
+      31768,
+      31769,
+      31770,
+      31771,
+      31772
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email de prospección",
+    "ids": [
+      26531,
+      31398,
+      31399,
+      31400,
+      31401,
+      31402
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email de venta flash",
+    "ids": [
+      29188,
+      31783,
+      31784,
+      31785,
+      31786,
+      31787
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email encuesta a clientes",
+    "ids": [
+      29194,
+      31813,
+      31814,
+      31815,
+      31816,
+      31817
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email membresía o contenido exclusivo",
+    "ids": [
+      29187,
+      31778,
+      31779,
+      31780,
+      31781,
+      31782
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email noticias de la empresa",
+    "ids": [
+      29195,
+      31818,
+      31819,
+      31820,
+      31821,
+      31822
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Email para igualación de precio en hotel",
+    "ids": [
+      26559,
+      31438,
+      31439,
+      31440,
+      31441,
+      31442
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email programa de fidelización",
+    "ids": [
+      29189,
+      31788,
+      31789,
+      31790,
+      31791,
+      31792
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email registro a webinar o evento",
+    "ids": [
+      29193,
+      31808,
+      31809,
+      31810,
+      31811,
+      31812
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Email reseña postcompra",
+    "ids": [
+      29186,
+      31773,
+      31774,
+      31775,
+      31776,
+      31777
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo de IA y ML",
+    "nombre": "Enrutamiento resiliente entre modelos",
+    "ids": [
+      30840,
+      32390,
+      32391,
+      32392,
+      32393,
+      32394
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Entrevista a un Experto",
+    "ids": [
+      29146,
+      31533,
+      31534,
+      31535,
+      31536,
+      31537
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Entrevista o Testimonio del Cliente",
+    "ids": [
+      29127,
+      31943,
+      31944,
+      31945,
+      31946,
+      31947
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Escáner de fechas más baratas",
+    "ids": [
+      26555,
+      31418,
+      31419,
+      31420,
+      31421,
+      31422
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Escáner de patrones",
+    "ids": [
+      30184,
+      32118,
+      32119,
+      32120,
+      32121,
+      32122
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Escritor técnico",
+    "ids": [
+      29221,
+      31708,
+      31709,
+      31710,
+      31711,
+      31712
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Ingeniería de sistemas",
+    "nombre": "Especialista en tecnología de la información",
+    "ids": [
+      29216,
+      32063,
+      32064,
+      32065,
+      32066,
+      32067
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Emprendimiento",
+    "nombre": "Estrategia de pensamiento sistémico",
+    "ids": [
+      29253,
+      32093,
+      32094,
+      32095,
+      32096,
+      32097
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SOPs",
+    "nombre": "Estrategias contra la pérdida de clientes",
+    "ids": [
+      26271,
+      31316,
+      31317,
+      31318,
+      31319,
+      31320
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Personas y Roles",
+    "subcategoria": "Empleo",
+    "nombre": "Evaluación de desempeño con feedback constructivo",
+    "ids": [
+      28027,
+      31207,
+      31208,
+      31209,
+      31210,
+      31211
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Evento o Promoción Especial",
+    "ids": [
+      29118,
+      31888,
+      31889,
+      31890,
+      31891,
+      31892
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Experto en comida barata",
+    "ids": [
+      26423,
+      31358,
+      31359,
+      31360,
+      31361,
+      31362
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Explorador de alojamientos alternativos",
+    "ids": [
+      26561,
+      31448,
+      31449,
+      31450,
+      31451,
+      31452
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Emprendimiento",
+    "nombre": "Explorador de oportunidades de negocio",
+    "ids": [
+      25408,
+      31059,
+      31060,
+      31061
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Extractor de alto rendimiento",
+    "ids": [
+      30188,
+      32128,
+      32129,
+      32130,
+      32131,
+      32132
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SEO",
+    "nombre": "FAQ invertida de búsqueda",
+    "ids": [
+      30199,
+      32158,
+      32159,
+      32160,
+      32161,
+      32162
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Fares ocultos y opciones alternativas",
+    "ids": [
+      25898,
+      31256,
+      31257,
+      31258,
+      31259,
+      31260
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Filosofía completa de aprendizaje de Richard Feynman",
+    "ids": [
+      30453,
+      32248
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Investigación",
+    "nombre": "Flujo de investigación asistido por IA",
+    "ids": [
+      25654,
+      31054,
+      31055,
+      31056,
+      31057,
+      31058
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Follow-up inteligente",
+    "ids": [
+      26535,
+      31388,
+      31389,
+      31390,
+      31391,
+      31392
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Desarrollo de producto",
+    "nombre": "Fragmento de hoja de ruta",
+    "ids": [
+      26265,
+      31291,
+      31292,
+      31293,
+      31294,
+      31295
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Frase Inspiradora",
+    "ids": [
+      29123,
+      31923,
+      31924,
+      31925,
+      31926,
+      31927
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo de software",
+    "nombre": "Función TypeScript Black-Scholes",
+    "ids": [
+      29209,
+      31683,
+      31684,
+      31685,
+      31686,
+      31687
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Generador de examen simulado",
+    "ids": [
+      30190,
+      32138,
+      32139,
+      32140,
+      32141,
+      32142
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Programación",
+    "nombre": "Generador de expresiones regulares",
+    "ids": [
+      29215,
+      32058,
+      32059,
+      32060,
+      32061,
+      32062
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Guía Paso a Paso",
+    "ids": [
+      29132,
+      31458,
+      31459,
+      31460,
+      31461,
+      31462
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Imágenes / Vídeo",
+    "subcategoria": "YouTube / Vídeo",
+    "nombre": "Guion completo y lista de planos",
+    "ids": [
+      26351,
+      32327
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Guión",
+    "nombre": "Guión de llamada en 45 segundos",
+    "ids": [
+      26532,
+      31373,
+      31374,
+      31375,
+      31376,
+      31377
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Guion YouTube con enfoque sostenible",
+    "ids": [
+      29163,
+      31628,
+      31629,
+      31630,
+      31631,
+      31632
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Guion YouTube con titular y gancho",
+    "ids": [
+      29166,
+      31638,
+      31639,
+      31640,
+      31641,
+      31642
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Guion YouTube con uso real",
+    "ids": [
+      29165,
+      31633,
+      31634,
+      31635,
+      31636,
+      31637
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Guion YouTube con valores de marca",
+    "ids": [
+      29161,
+      31618,
+      31619,
+      31620,
+      31621,
+      31622
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Guion YouTube con vida diaria",
+    "ids": [
+      29162,
+      31623,
+      31624,
+      31625,
+      31626,
+      31627
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Guion YouTube evolución de producto",
+    "ids": [
+      29164,
+      31573,
+      31574,
+      31575,
+      31576,
+      31577
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Guion YouTube presentación de producto",
+    "ids": [
+      29167,
+      31643,
+      31644,
+      31645,
+      31646,
+      31647
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Guion YouTube transformación inspiradora",
+    "ids": [
+      29168,
+      31648,
+      31649,
+      31650,
+      31651,
+      31652
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Hilos con tensión narrativa",
+    "ids": [
+      30838,
+      32380,
+      32381,
+      32382,
+      32383,
+      32384
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Historia de Éxito Relatable",
+    "ids": [
+      29143,
+      31518,
+      31519,
+      31520,
+      31521,
+      31522
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Historia de Origen",
+    "ids": [
+      29154,
+      31583,
+      31584,
+      31585,
+      31586,
+      31587
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Historia del Fundador",
+    "ids": [
+      29121,
+      31913,
+      31914,
+      31915,
+      31916,
+      31917
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Historias de Éxito de Clientes",
+    "ids": [
+      29137,
+      31468,
+      31469,
+      31470,
+      31471,
+      31472
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Historias de Fracasos y Éxito",
+    "ids": [
+      29151,
+      31558,
+      31559,
+      31560,
+      31561,
+      31562
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Blogging",
+    "nombre": "Ideas de artículos de blog",
+    "ids": [
+      26764,
+      31116,
+      31117,
+      31118,
+      31119,
+      31120
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Diseño gráfico",
+    "nombre": "Imagen monocromática premium de logotipo",
+    "ids": [
+      30858,
+      30976
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Diseño gráfico",
+    "nombre": "Imagen orgánica de producto para redes",
+    "ids": [
+      26700,
+      30983,
+      30984,
+      30985,
+      30986,
+      30987
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Salud y bienestar",
+    "nombre": "Inercia del sueño al despertar",
+    "ids": [
+      30887,
+      31146,
+      31147,
+      31148,
+      31149,
+      31150
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers como embajador continuo",
+    "ids": [
+      29176,
+      31713,
+      31714,
+      31715,
+      31716,
+      31717
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers como experto de nicho",
+    "ids": [
+      29173,
+      31688,
+      31689,
+      31690,
+      31691,
+      31692
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers como fuente confiable",
+    "ids": [
+      29178,
+      31733,
+      31734,
+      31735,
+      31736,
+      31737
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers con antes y después",
+    "ids": [
+      29177,
+      31718,
+      31719,
+      31720,
+      31721,
+      31722
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers con causas sociales",
+    "ids": [
+      29171,
+      31668,
+      31669,
+      31670,
+      31671,
+      31672
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers con contenido entretenido",
+    "ids": [
+      29180,
+      31743,
+      31744,
+      31745,
+      31746,
+      31747
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers con desafío o concurso",
+    "ids": [
+      29179,
+      31738,
+      31739,
+      31740,
+      31741,
+      31742
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers con experiencias personales",
+    "ids": [
+      29169,
+      31653,
+      31654,
+      31655,
+      31656,
+      31657
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers con integración cotidiana",
+    "ids": [
+      29174,
+      31693,
+      31694,
+      31695,
+      31696,
+      31697
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers con perfil personal alineado",
+    "ids": [
+      29172,
+      31678,
+      31679,
+      31680,
+      31681,
+      31682
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers con versatilidad de uso",
+    "ids": [
+      29175,
+      31698,
+      31699,
+      31700,
+      31701,
+      31702
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Influencers en plataformas específicas",
+    "ids": [
+      29170,
+      31658,
+      31659,
+      31660,
+      31661,
+      31662
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Diseño gráfico",
+    "nombre": "Infografía horizontal de cuatro pasos",
+    "ids": [
+      30895,
+      31186,
+      31187,
+      31188,
+      31189,
+      31190
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Información Valiosa",
+    "ids": [
+      29139,
+      31498,
+      31499,
+      31500,
+      31501,
+      31502
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo de IA y ML",
+    "nombre": "Ingeniero de aprendizaje automático",
+    "ids": [
+      29219,
+      32078,
+      32079,
+      32080,
+      32081,
+      32082
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Meta-Prompt",
+    "subcategoria": "Análisis",
+    "nombre": "Ingeniero de prompts con entrevista",
+    "ids": [
+      25895,
+      30934,
+      30935,
+      30936,
+      30937,
+      30938
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Investigación de mercado",
+    "nombre": "Instantánea de ICP",
+    "ids": [
+      26267,
+      31301,
+      31302,
+      31303,
+      31304,
+      31305
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SEO",
+    "nombre": "Intenciones ocultas de búsqueda",
+    "ids": [
+      30197,
+      32148,
+      32149,
+      32150,
+      32151,
+      32152
+    ],
+    "ias": [
+      "CHATGPT",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Programación",
+    "nombre": "Intérprete de PHP",
+    "ids": [
+      29212,
+      32043,
+      32044,
+      32045,
+      32046,
+      32047
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Programación",
+    "nombre": "Intérprete de Python",
+    "ids": [
+      29220,
+      32083,
+      32084,
+      32085,
+      32086,
+      32087
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Programación",
+    "nombre": "Intérprete de R",
+    "ids": [
+      29214,
+      32053,
+      32054,
+      32055,
+      32056,
+      32057
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Investigación de mercado",
+    "nombre": "Investigador de puntos de dolor SaaS",
+    "ids": [
+      30442,
+      32322,
+      32323,
+      32324,
+      32325,
+      32326
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Investigación",
+    "nombre": "Investigador modular de fuentes y decisiones",
+    "ids": [
+      31049,
+      31050,
+      31051,
+      31052,
+      31053
+    ],
+    "ias": [
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Diseño web",
+    "nombre": "Kit de copia de UX",
+    "ids": [
+      26266,
+      31296,
+      31297,
+      31298,
+      31299,
+      31300
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "La página única",
+    "ids": [
+      30566,
+      32249,
+      32250,
+      32251,
+      32252,
+      32253
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Localizador de alojamientos económicos",
+    "ids": [
+      26421,
+      31348,
+      31349,
+      31350,
+      31351,
+      31352
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo de software",
+    "nombre": "Mapa de arquitectura del repositorio",
+    "ids": [
+      26491,
+      31071,
+      31072,
+      31073,
+      31074,
+      31075
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Mapa de calor del temario",
+    "ids": [
+      30186,
+      32108,
+      32109,
+      32110,
+      32111,
+      32112
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Investigación de mercado",
+    "nombre": "Mapa de mercado con evidencia",
+    "ids": [
+      25394,
+      31068,
+      31069,
+      31070
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Agile Marketing",
+    "ids": [
+      29206,
+      31603,
+      31604,
+      31605,
+      31606,
+      31607
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Bullseye Framework",
+    "ids": [
+      29204,
+      31883,
+      31884,
+      31885,
+      31886,
+      31887
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Flywheel de Crecimiento",
+    "ids": [
+      29205,
+      31493,
+      31494,
+      31495,
+      31496,
+      31497
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Four Steps to Epiphany",
+    "ids": [
+      29201,
+      31868,
+      31869,
+      31870,
+      31871,
+      31872
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Funnel Framework",
+    "ids": [
+      29197,
+      31828,
+      31829,
+      31830,
+      31831,
+      31832
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Innovation Matrix",
+    "ids": [
+      29202,
+      31873,
+      31874,
+      31875,
+      31876,
+      31877
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Lean Analytics Cycle",
+    "ids": [
+      29203,
+      31878,
+      31879,
+      31880,
+      31881,
+      31882
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Lean UX Cycle",
+    "ids": [
+      29196,
+      31823,
+      31824,
+      31825,
+      31826,
+      31827
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Marketing Hourglass",
+    "ids": [
+      29199,
+      31838,
+      31839,
+      31840,
+      31841,
+      31842
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Neuromarketing",
+    "ids": [
+      29207,
+      31663,
+      31664,
+      31665,
+      31666,
+      31667
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Publicidad",
+    "nombre": "Marco Stack de Crecimiento",
+    "ids": [
+      29200,
+      31843,
+      31844,
+      31845,
+      31846,
+      31847
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Diseño y Multimedia",
+    "subcategoria": "Edición de imagen",
+    "nombre": "Mejora de piel en una foto",
+    "ids": [
+      30693,
+      32188,
+      32189,
+      32190,
+      32191,
+      32192
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Mensaje Auténtico",
+    "ids": [
+      29136,
+      31488,
+      31489,
+      31490,
+      31491,
+      31492
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Mensaje de LinkedIn",
+    "ids": [
+      26534,
+      31383,
+      31384,
+      31385,
+      31386,
+      31387
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Coaching",
+    "nombre": "Método Disney de tres perspectivas",
+    "ids": [
+      30889,
+      31156,
+      31157,
+      31158,
+      31159,
+      31160
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Método Feynman forzado",
+    "ids": [
+      30567,
+      32335,
+      32336,
+      32337,
+      32338,
+      32339
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SEO",
+    "nombre": "Micro-momentos SEO del usuario",
+    "ids": [
+      30202,
+      32168,
+      32169,
+      32170,
+      32171,
+      32172
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Diseño gráfico",
+    "nombre": "Mockup y packshot fiel de producto",
+    "ids": [
+      26697,
+      31096,
+      31097,
+      31098,
+      31099,
+      31100
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Modo Juego: Pomodoro para tareas aburridas",
+    "ids": [
+      30412,
+      32193,
+      32194,
+      32195,
+      32196,
+      32197
+    ],
+    "ias": [
+      "CHATGPT",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Monitor de errores de tarifa",
+    "ids": [
+      26420,
+      31343,
+      31344,
+      31345,
+      31346,
+      31347
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Meta-Prompt",
+    "subcategoria": "Análisis",
+    "nombre": "Monitorización de obsolescencia de prompts",
+    "ids": [
+      30703,
+      32285,
+      32286
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Meta-Prompt",
+    "subcategoria": "Análisis",
+    "nombre": "Motor de análisis riguroso y verificable",
+    "ids": [
+      29273,
+      31166,
+      31167,
+      31168,
+      31169,
+      31170
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Ingeniería de datos y bases de datos",
+    "nombre": "Motor de búsqueda Solr independiente",
+    "ids": [
+      29211,
+      32038,
+      32039,
+      32040,
+      32041,
+      32042
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Escritura Creativa",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Naturalización rápida de voz y ritmo",
+    "ids": [
+      26381,
+      31338,
+      31339,
+      31340,
+      31341,
+      31342
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Noticias de IA en contenido viral",
+    "ids": [
+      30805,
+      32317,
+      32318,
+      32319,
+      32320,
+      32321
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Novedades del Producto",
+    "ids": [
+      29125,
+      31933,
+      31934,
+      31935,
+      31936,
+      31937
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Personas y Roles",
+    "subcategoria": "Salud y bienestar",
+    "nombre": "Nutricionista",
+    "ids": [
+      29230,
+      31858,
+      31859,
+      31860,
+      31861,
+      31862
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Ofertas directas de aerolíneas",
+    "ids": [
+      25899,
+      31261,
+      31262,
+      31263,
+      31264,
+      31265
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Ofertas Únicas",
+    "ids": [
+      29134,
+      31473,
+      31474,
+      31475,
+      31476,
+      31477
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Empleo",
+    "nombre": "Optimizador de CV y candidatura",
+    "ids": [
+      25961,
+      30899,
+      30900,
+      30901,
+      30902,
+      30903
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SEO",
+    "nombre": "Optimizador de esquemas",
+    "ids": [
+      26259,
+      31271,
+      31272,
+      31273,
+      31274,
+      31275
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Optimizador de ruta con múltiples alojamientos",
+    "ids": [
+      26557,
+      31428,
+      31429,
+      31430,
+      31431,
+      31432
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Optimizador de vuelos y viaje",
+    "ids": [
+      30818,
+      32330,
+      32331,
+      32332,
+      32333,
+      32334
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Empleo",
+    "nombre": "Optimizar este perfil de LinkedIn",
+    "ids": [
+      26509,
+      31201,
+      31202,
+      31203,
+      31204,
+      31205
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Organizador del caos",
+    "ids": [
+      30408,
+      32218,
+      32219,
+      32220,
+      32221,
+      32222
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Pareto aplicado al estudio",
+    "ids": [
+      30189,
+      32133,
+      32134,
+      32135,
+      32136,
+      32137
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Análisis",
+    "nombre": "Patrones no clínicos en historial de búsquedas",
+    "ids": [
+      30692,
+      31136,
+      31137,
+      31138,
+      31139,
+      31140
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Investigación de mercado",
+    "nombre": "Perfiles de cliente basados en evidencia",
+    "ids": [
+      27217,
+      31062,
+      31063,
+      31064
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Diseño gráfico",
+    "nombre": "Personaje infantil consistente entre ilustraciones",
+    "ids": [
+      30888,
+      31151,
+      31152,
+      31153,
+      31154,
+      31155
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Perspectiva Única",
+    "ids": [
+      29138,
+      31483,
+      31484,
+      31485,
+      31486,
+      31487
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Plan de acción completo y adaptable",
+    "ids": [
+      30621,
+      31003,
+      31004,
+      31005,
+      31006,
+      31007
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Imágenes / Vídeo",
+    "subcategoria": "YouTube / Vídeo",
+    "nombre": "Plan de edición y B-roll",
+    "ids": [
+      30796,
+      32328
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Cloud Computing y DevOps",
+    "nombre": "Plan de migración",
+    "ids": [
+      26263,
+      31281,
+      31282,
+      31283,
+      31284,
+      31285
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Emprendimiento",
+    "nombre": "Plan maestro de alianzas estratégicas",
+    "ids": [
+      30817,
+      32307,
+      32308,
+      32309,
+      32310,
+      32311
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Plan semanal 80/20 ejecutable",
+    "ids": [
+      25596,
+      31091,
+      31092,
+      31093,
+      31094,
+      31095
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Escritura Creativa",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Poema según tema, forma y tono",
+    "ids": [
+      25144,
+      31231,
+      31232,
+      31233,
+      31234,
+      31235
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Preguntas Frecuentes",
+    "ids": [
+      29148,
+      31543,
+      31544,
+      31545,
+      31546,
+      31547
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Preguntas y Respuestas en Vivo (Q&A)",
+    "ids": [
+      29160,
+      31613,
+      31614,
+      31615,
+      31616,
+      31617
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Presentaciones",
+    "nombre": "Presentación de cambio organizativo",
+    "ids": [
+      30843,
+      32405,
+      32406,
+      32407,
+      32408,
+      32409
+    ],
+    "ias": [
+      "CHATGPT",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Presentaciones",
+    "nombre": "Presentación de crisis y recuperación",
+    "ids": [
+      25674,
+      32370,
+      32371,
+      32372,
+      32373,
+      32374
+    ],
+    "ias": [
+      "CHATGPT",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Finanzas / Inversión",
+    "nombre": "Presentación de decisión M&A",
+    "ids": [
+      30842,
+      32400,
+      32401,
+      32402,
+      32403,
+      32404
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Presentaciones",
+    "nombre": "Presentación de entrada en mercado",
+    "ids": [
+      27205,
+      31453,
+      31454,
+      31455,
+      31456,
+      31457
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Presentaciones",
+    "nombre": "Presentación de estrategia de crecimiento",
+    "ids": [
+      29198,
+      31226,
+      31227,
+      31228,
+      31229,
+      31230
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Presentaciones",
+    "nombre": "Presentación estratégica para consejo",
+    "ids": [
+      30841,
+      32395,
+      32396,
+      32397,
+      32398,
+      32399
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Ingeniería de aseguramiento de la calidad",
+    "nombre": "Probador de calidad de software",
+    "ids": [
+      29224,
+      32088,
+      32089,
+      32090,
+      32091,
+      32092
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Ciberseguridad",
+    "nombre": "Protocolo de borrado de huella digital",
+    "ids": [
+      30844,
+      32410,
+      32411,
+      32412,
+      32413,
+      32414
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Programación",
+    "nombre": "Publicación de Stack Overflow",
+    "ids": [
+      29213,
+      32048,
+      32049,
+      32050,
+      32051,
+      32052
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Publicaciones de Facebook con alcance orgánico",
+    "ids": [
+      30702,
+      31126,
+      31127,
+      31128,
+      31129,
+      31130
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Pulidor de borradores",
+    "ids": [
+      26260,
+      31276,
+      31277,
+      31278,
+      31279,
+      31280
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Rastreador de evolución",
+    "ids": [
+      30187,
+      32123,
+      32124,
+      32125,
+      32126,
+      32127
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Finanzas / Inversión",
+    "nombre": "Realizar un análisis prospectivo completo para invertir",
+    "ids": [
+      30407,
+      32213,
+      32214,
+      32215,
+      32216,
+      32217
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Receta o Tutorial",
+    "ids": [
+      29128,
+      31948,
+      31949,
+      31950,
+      31951,
+      31952
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Ocio y Entretenimiento",
+    "subcategoria": "Cocina",
+    "nombre": "Recetas con ingredientes disponibles",
+    "ids": [
+      30701,
+      31141,
+      31142,
+      31143,
+      31144,
+      31145
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Recomendación de Producto o Servicio",
+    "ids": [
+      29120,
+      31908,
+      31909,
+      31910,
+      31911,
+      31912
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Recorrido de las Instalaciones",
+    "ids": [
+      29149,
+      31548,
+      31549,
+      31550,
+      31551,
+      31552
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Recorrido Virtual",
+    "ids": [
+      29159,
+      31608,
+      31609,
+      31610,
+      31611,
+      31612
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Escritura Creativa",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Reescritura conversacional directa",
+    "ids": [
+      26377,
+      32312,
+      32313,
+      32314,
+      32315,
+      32316
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Escritura Creativa",
+    "subcategoria": "Escritura y edición",
+    "nombre": "Reescritura creativa y mejora total",
+    "ids": [
+      30763,
+      32297,
+      32298,
+      32299,
+      32300,
+      32301
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SEO",
+    "nombre": "Remix SEO del contenido líder",
+    "ids": [
+      30203,
+      32173,
+      32174,
+      32175,
+      32176,
+      32177
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Rescate de ojos cerrados",
+    "ids": [
+      30852,
+      30959,
+      30960,
+      30961,
+      30962,
+      30963
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Resolución de Problemas",
+    "ids": [
+      29133,
+      31463,
+      31464,
+      31465,
+      31466,
+      31467
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Investigación",
+    "nombre": "Respuesta con citas obligatorias",
+    "ids": [
+      30765,
+      32302,
+      32303,
+      32304,
+      32305,
+      32306
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email / Comunicación",
+    "nombre": "Respuesta firme a correos difíciles",
+    "ids": [
+      26513,
+      31081,
+      31082,
+      31083,
+      31084,
+      31085
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email / Comunicación",
+    "nombre": "Resumir un hilo de correos para dirección",
+    "ids": [
+      30898,
+      31212
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Retoque profesional de piel",
+    "ids": [
+      30853,
+      30964,
+      30965,
+      30966,
+      30967,
+      30968
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Retos o Concursos",
+    "ids": [
+      29156,
+      31588,
+      31589,
+      31590,
+      31591,
+      31592
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Retrato de cumpleaños editorial",
+    "ids": [
+      30854,
+      30969,
+      30970,
+      30971,
+      30972,
+      30973
+    ],
+    "ias": [
+      "CHATGPT",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Retrato en hora dorada",
+    "ids": [
+      30636,
+      30924,
+      30925,
+      30926,
+      30927,
+      30928
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Retrato profesional adaptable a LinkedIn",
+    "ids": [
+      29090,
+      31196,
+      31197,
+      31198,
+      31199,
+      31200
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Retrospectiva de la Empresa",
+    "ids": [
+      29116,
+      31893,
+      31894,
+      31895,
+      31896,
+      31897
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Testing / QA",
+    "nombre": "Revisión de código",
+    "ids": [
+      26261,
+      31321,
+      31322,
+      31323,
+      31324,
+      31325
+    ],
+    "ias": [
+      "CHATGPT",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo de software",
+    "nombre": "Revisión de código por gravedad",
+    "ids": [
+      26472,
+      31044,
+      31045,
+      31046,
+      31047,
+      31048
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Revisión de Productos o Servicios",
+    "ids": [
+      29152,
+      31578,
+      31579,
+      31580,
+      31581,
+      31582
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Análisis",
+    "nombre": "Revisor final de calidad de entregables",
+    "ids": [
+      25551,
+      31171,
+      31172,
+      31173,
+      31174,
+      31175
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Rompiendo la Fricción Inicial",
+    "ids": [
+      30411,
+      32183,
+      32184,
+      32185,
+      32186,
+      32187
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo de software",
+    "nombre": "Scraper web ético con alertas",
+    "ids": [
+      28748,
+      30904,
+      30905,
+      30906,
+      30907,
+      30908
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Email marketing",
+    "nombre": "Secuencia de 3 correos electrónicos",
+    "ids": [
+      26268,
+      31306,
+      31307,
+      31308,
+      31309,
+      31310
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Meta-Prompt",
+    "subcategoria": "Análisis",
+    "nombre": "Self-Refine con autocorrección",
+    "ids": [
+      30764,
+      31221,
+      31222,
+      31223,
+      31224,
+      31225
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Fotografía / Retrato",
+    "nombre": "Selfie con personajes temáticos",
+    "ids": [
+      30691,
+      32269
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SEO",
+    "nombre": "SEO emocional para más clics",
+    "ids": [
+      30200,
+      32163,
+      32164,
+      32165,
+      32166,
+      32167
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "SEO",
+    "nombre": "SEO narrativo para palabras clave",
+    "ids": [
+      30196,
+      32143,
+      32144,
+      32145,
+      32146,
+      32147
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Estudio",
+    "nombre": "Simulador de errores reales",
+    "ids": [
+      30570,
+      32340,
+      32341,
+      32342,
+      32343,
+      32344
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Resumen",
+    "nombre": "Síntesis crítica de documentos largos",
+    "ids": [
+      30359,
+      31029,
+      31030,
+      31031,
+      31032,
+      31033
+    ],
+    "ias": [
+      "CHATGPT",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Meta-Prompt",
+    "subcategoria": "Análisis",
+    "nombre": "Sistema de ejecución en tres capas",
+    "ids": [
+      30833,
+      32345,
+      32346,
+      32347,
+      32348,
+      32349
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Desarrollo de software",
+    "nombre": "Sistema de email automatizado con Python",
+    "ids": [
+      28749,
+      30909,
+      30910,
+      30911,
+      30912,
+      30913
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Sistema de retorno de vida",
+    "ids": [
+      29328,
+      31013,
+      31014,
+      31015,
+      31016,
+      31017
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Finanzas / Inversión",
+    "nombre": "Sistema Integral de Ingresos y Resiliencia",
+    "ids": [
+      30855,
+      30974
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Análisis",
+    "nombre": "Socio crítico de pensamiento con IA",
+    "ids": [
+      30488,
+      30993,
+      30994,
+      30995,
+      30996,
+      30997
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Ciencia y Tecnología",
+    "subcategoria": "Hojas de Cálculo",
+    "nombre": "Solucionador de errores de fórmulas en Excel",
+    "ids": [
+      30449,
+      32228,
+      32229,
+      32230,
+      32231,
+      32232
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Desarrollo personal",
+    "subcategoria": "Coaching",
+    "nombre": "Sprint de 90 minutos para problemas complejos",
+    "ids": [
+      25904,
+      31018,
+      31019,
+      31020,
+      31021,
+      31022
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Superar Objeciones",
+    "ids": [
+      29140,
+      31503,
+      31504,
+      31505,
+      31506,
+      31507
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Programación y Desarrollo",
+    "subcategoria": "Ingeniería de datos y bases de datos",
+    "nombre": "Terminal de SQL",
+    "ids": [
+      29223,
+      31968,
+      31969,
+      31970,
+      31971,
+      31972
+    ],
+    "ias": [
+      "CHATGPT",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Marketing de producto",
+    "nombre": "Trabajos a realizar",
+    "ids": [
+      26264,
+      31286,
+      31287,
+      31288,
+      31289,
+      31290
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Productividad / Hábitos",
+    "nombre": "Transformar trabajo previo en sistemas reutilizables",
+    "ids": [
+      29350,
+      32098,
+      32099,
+      32100,
+      32101,
+      32102
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Marca personal / LinkedIn",
+    "nombre": "Tres expertos crean posts de LinkedIn",
+    "ids": [
+      30454,
+      30939,
+      30940,
+      30941,
+      30942,
+      30943
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Diseño y Multimedia",
+    "subcategoria": "Edición de imagen",
+    "nombre": "Tres formatos sin alterar el diseño",
+    "ids": [
+      30530,
+      31106,
+      31107,
+      31108,
+      31109,
+      31110
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Docencia",
+    "nombre": "Tutor académico",
+    "ids": [
+      29231,
+      31863,
+      31864,
+      31865,
+      31866,
+      31867
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Aprendizaje y Educación",
+    "subcategoria": "Docencia",
+    "nombre": "Tutor experto para dominar cualquier tema",
+    "ids": [
+      30223,
+      31023
+    ],
+    "ias": [
+      "CLAUDE",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Diseño gráfico",
+    "nombre": "Variaciones de color y acabado",
+    "ids": [
+      26699,
+      30988,
+      30989,
+      30990,
+      30991,
+      30992
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Viajes y Turismo",
+    "subcategoria": "Viajes",
+    "nombre": "Verificación de reembolsos y flexibilidad hotelera",
+    "ids": [
+      26560,
+      31443,
+      31444,
+      31445,
+      31446,
+      31447
+    ],
+    "ias": [
+      "CHATGPT",
+      "GROK",
+      "GEMINI",
+      "CLAUDE",
+      "PERPLEXITY",
+      "NOTEBOOKLM"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Resúmenes y Análisis",
+    "subcategoria": "Investigación",
+    "nombre": "Verificación práctica antes de actuar",
+    "ids": [
+      30405,
+      31101,
+      31102,
+      31103,
+      31104,
+      31105
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Video Interactivo",
+    "ids": [
+      29150,
+      31553,
+      31554,
+      31555,
+      31556,
+      31557
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Video Viral con CTA",
+    "ids": [
+      29144,
+      31523,
+      31524,
+      31525,
+      31526,
+      31527
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Video Viral Creativo",
+    "ids": [
+      29145,
+      31528,
+      31529,
+      31530,
+      31531,
+      31532
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Empresas y Marketing",
+    "subcategoria": "Redes Sociales",
+    "nombre": "Videos de Celebridades o Influencers",
+    "ids": [
+      29158,
+      31598,
+      31599,
+      31600,
+      31601,
+      31602
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Creación de Imágenes",
+    "subcategoria": "Diseño gráfico",
+    "nombre": "Visual premium de marca minimalista",
+    "ids": [
+      26698,
+      30978,
+      30979,
+      30980,
+      30981,
+      30982
+    ],
+    "ias": [
+      "CHATGPT",
+      "PERPLEXITY",
+      "NOTEBOOKLM",
+      "GROK",
+      "GEMINI",
+      "CLAUDE"
+    ],
+    "notebook_en_lote": true,
+    "notebook_en_notas": false
+  },
+  {
+    "categoria": "Imágenes / Vídeo",
+    "subcategoria": "YouTube / Vídeo",
+    "nombre": "Web a vídeo animado con código",
+    "ids": [
+      30897,
+      31206
+    ],
+    "ias": [
+      "CHATGPT",
+      "GEMINI"
+    ],
+    "notebook_en_lote": false,
+    "notebook_en_notas": false
+  }
+]

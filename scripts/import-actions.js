@@ -36,7 +36,7 @@
     if (/^imágenes\s*\/\s*vídeo$/i.test(prompt.categoria)) {
       return ['CHATGPT', 'GEMINI'].map((ia) => ({...prompt, ia}));
     }
-    const defaultIas = ['CHATGPT', 'CLAUDE', 'GEMINI', 'GROK', 'NOTEBOOKLM', 'PERPLEXITY'];
+    const defaultIas = ['CHATGPT', 'CLAUDE', 'GEMINI', 'GROK', 'PERPLEXITY'];
     return defaultIas.map((ia) => ({...prompt, ia}));
   };
 
