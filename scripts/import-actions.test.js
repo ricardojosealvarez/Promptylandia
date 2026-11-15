@@ -126,3 +126,33 @@ test('evita actualizar dos veces el mismo prompt en un fichero', () => {
   assert.equal(plan.updates.length, 1);
   assert.match(plan.errors[0], /ya se actualiza en otra fila/);
 });
+
+test('expande Multiples desde NOTAS y sincroniza las etiquetas hermanas', () => {
+  const priorPrompt = {...baseRow, ia: 'CHATGPT', nombre: 'Prompt anterior', prompt: 'Contenido anterior', notas: 'Gemini, ChatGPT'};
+  const secondIa = {...priorPrompt, id: 11, ia: 'GEMINI'};
+  const update = {
+    ...baseRow,
+    ACCION: 'ACTUALIZACION',
+    IA: 'Multiples',
+    NOMBRE: '',
+    NOMBRE_ANTIGUO: 'Prompt anterior',
+    NOMBRE_NUEVO: 'Prompt actualizado',
+    PROMPT: 'Contenido actualizado',
+    NOTAS: 'ChatGPT y Gemini',
+  };
+  const plan = createImportPlan([update], [priorPrompt, secondIa]);
+
+  assert.deepEqual(plan.errors, []);
+  assert.deepEqual(plan.updates[0].targetIas, ['CHATGPT', 'GEMINI']);
+  assert.equal(plan.updates[0].retainedUpdates.length, 2);
+  assert.equal(plan.updates[0].additionalPrompts.length, 0);
+  assert.deepEqual(plan.updates[0].removeIds, []);
+});
+
+test('rechaza Multiples sin una IA explícita en NOTAS', () => {
+  const row = {...baseRow, IA: 'Multiples', NOTAS: 'Compatible con cualquier modelo'};
+  const plan = createImportPlan([row], existing);
+
+  assert.equal(plan.inserts.length, 0);
+  assert.match(plan.errors[0], /NOTAS debe especificar las IAs/);
+});
