@@ -329,7 +329,7 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
   <div class="tab" id="tab-users" onclick="requireUsersAdmin()">Usuarios</div>
   <div class="topbar-right">
     <div class="record-count">Total: <span id="totalCount">…</span></div>
-    <button class="version-button" id="versionButton" type="button" onclick="openReleaseNotes()" aria-haspopup="dialog">v1.19.0</button>
+<button class="version-button" id="versionButton" type="button" onclick="openReleaseNotes()" aria-haspopup="dialog">v1.20.0</button>
   </div>
 </div>
 
@@ -596,9 +596,9 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
 <div class="toast" id="toast"></div>
 
 <script src="scripts/postgrest-search.js"></script>
-<script src="scripts/release-notes-1.18.0.js?v=1.19.0"></script>
+<script src="scripts/release-notes-1.18.0.js?v=1.20.0"></script>
 <script src="scripts/prompt-novelty.js"></script>
-<script src="scripts/import-actions.js?v=1.19.0"></script>
+<script src="scripts/import-actions.js?v=1.20.0"></script>
 <script src="scripts/prompt-suggestions.js?v=1.18.0"></script>
 <script src="scripts/featured-novelty.js?v=1.14.3"></script>
 <script src="scripts/auth-session.js"></script>
@@ -610,7 +610,8 @@ const PUBLIC_APP_URL   = 'https://ricardojosealvarez.github.io/Promptylandia/';
 // ─────────────────────────────────────────────────────────────────
 
 const CATS   = ["Aprendizaje y Educación", "Ciencia y Tecnología", "Creación de Imágenes", "Cultura y Ocio", "Desarrollo personal", "Empresas y Marketing", "Escritura Creativa", "Imágenes / Vídeo", "Meta-Prompt", "Personas y Roles", "Programación y Desarrollo", "Resúmenes y Análisis", "Traducción y Lingüística"];
-const IAS    = ["CHATGPT", "CLAUDE", "GEMINI", "GROK", "NOTEBOOKLM", "Multiples", "PERPLEXITY"];
+const IAS    = ["CHATGPT", "CLAUDE", "GEMINI", "GROK", "NOTEBOOKLM", "PERPLEXITY"];
+const MULTIPLE_IA = 'MULTIPLES';
 const SUBCATS= {"Aprendizaje y Educación": ["Desarrollo de producto", "Diseño e ingeniería de producto", "Docencia", "Escritura y edición", "Estudio", "Idiomas", "Investigación", "Presentaciones", "Resumen", "Vida universitaria"], "Ciencia y Tecnología": ["Análisis", "Análisis de datos", "Auditoría", "Desarrollo de software", "Diseño web", "Docencia", "Hojas de Cálculo", "Ingeniería de aseguramiento de la calidad", "Investigación", "Investigación de mercado", "Legal", "Redes Sociales", "Resumen", "Seguridad"], "Creación de Imágenes": ["Análisis", "Arquitectura", "Diseño gráfico", "Diseño web", "Email marketing", "Guión", "Marketing de producto", "Presentaciones", "Publicidad", "Redes Sociales", "YouTube / Vídeo"], "Cultura y Ocio": ["Análisis", "Autores", "Eventos", "Guión", "Idiomas", "Viajes"], "Desarrollo personal": ["Análisis", "Autores", "CRO", "Coaching", "Desarrollo de producto", "Diseño e ingeniería de producto", "Diseño web", "Docencia", "Empleo", "Empleo, Redes Sociales", "Estudio", "Finanzas", "Finanzas / Inversión", "Guión", "Idiomas", "Legal", "Periodismo", "Productividad / Hábitos", "Redes Sociales", "Relaciones", "Salud y bienestar", "Terapia", "Vida universitaria"], "Empresas y Marketing": ["Análisis", "Análisis de datos", "Atención al cliente", "Auditoría", "Autores", "Blogging", "CRO", "Cadena de suministro", "Coaching", "Contabilidad", "Copywriting", "Creación de contenido", "Desarrollo de apps móviles", "Desarrollo de producto", "Desarrollo de software", "Diseño e ingeniería de producto", "Diseño gráfico", "Diseño web", "Docencia", "Email marketing", "Empleo", "Emprendimiento", "Escritura y edición", "Estrategia creativa", "Estudio", "Eventos", "Finanzas", "Finanzas / Inversión", "Guión", "Hojas de Cálculo", "Investigación", "Investigación de mercado", "Legal", "Marketing de producto", "Novela", "Periodismo", "Presentaciones", "Productividad / Hábitos", "Publicidad", "Redes Sociales", "Relaciones públicas", "Resumen", "SEO", "SOPs", "Sistemas embebidos e IoT", "YouTube"], "Escritura Creativa": ["Análisis", "Autores", "Blogging", "Diseño web", "Escritura y edición", "Novela", "Periodismo"], "Imágenes / Vídeo": ["Desarrollo de apps móviles", "Diseño web", "Finanzas / Inversión", "Redes Sociales", "YouTube / Vídeo"], "Meta-Prompt": ["Análisis", "Copywriting", "Docencia", "Email marketing", "Empleo", "Investigación"], "Personas y Roles": ["Análisis", "Arquitectura", "Autores", "Blogging", "Ciberseguridad", "Coaching", "Creación de contenido", "Desarrollo de IA y ML", "Diseño e ingeniería de producto", "Diseño web", "Docencia", "Empleo", "Escritura y edición", "Estrategia creativa", "Estudio", "Finanzas / Inversión", "Guión", "Idiomas", "Investigación", "Legal", "Productividad / Hábitos", "Relaciones públicas", "SOPs", "Salud y bienestar", "Terapia", "Viajes", "Vida universitaria"], "Programación y Desarrollo": ["Análisis", "Análisis de datos", "Atención al cliente", "Auditoría", "Autores", "BBDD", "Ciberseguridad", "Ciencia de datos y aprendizaje automático", "Cloud Computing y DevOps", "Coaching", "Desarrollo de IA y ML", "Desarrollo de apps móviles", "Desarrollo de software", "Desarrollo web", "Diseño e ingeniería de producto", "Diseño web", "Docencia", "Email marketing", "Empleo", "Escritura y edición", "Estudio", "Finanzas", "Guión", "Idiomas", "Ingeniería de aseguramiento de la calidad", "Ingeniería de datos y bases de datos", "Ingeniería de hardware", "Ingeniería de sistemas", "Investigación", "Investigación de mercado", "Legal", "Novela", "Periodismo", "Presentaciones", "Productividad / Hábitos", "Programación", "Redes y seguridad", "Resumen", "Robótica y automatización", "SOPs", "Seguridad / Legal", "Sistemas embebidos e IoT"], "Resúmenes y Análisis": ["Análisis", "Análisis de datos", "Copywriting", "Diseño e ingeniería de producto", "Diseño web", "Email marketing", "Escritura y edición", "Finanzas / Inversión", "Ingeniería de aseguramiento de la calidad", "Investigación", "Investigación de mercado", "Legal", "Resumen", "Seguridad / Legal"], "Traducción y Lingüística": ["Escritura y edición", "Idiomas", "Seguridad / Legal"]};
 const PAGE_SIZE      = 50;
 const EDIT_PAGE_SIZE = 100;
@@ -838,7 +839,7 @@ async function loadMeta(){
     if(!catsSet.size) return;
     // Overwrite globals — all values now NFC normalized
     CATS.length=0; [...catsSet].sort().forEach(c=>CATS.push(c));
-    IAS.length=0;  [...iasSet].sort().forEach(i=>IAS.push(i));
+    IAS.length=0;  [...iasSet].filter(i=>i.toUpperCase()!==MULTIPLE_IA).sort().forEach(i=>IAS.push(i));
     Object.keys(SUBCATS).forEach(k=>delete SUBCATS[k]);
     Object.keys(subMap).forEach(c=>{ SUBCATS[c]=[...subMap[c]].sort(); });
   } catch(e){ console.warn('loadMeta failed, using static fallback:', e.message); }
@@ -995,7 +996,7 @@ function buildDropdowns(catId, iaId, withAll){
   CATS.forEach(c=>cSel.insertAdjacentHTML('beforeend','<option value="'+esc(c)+'">'+esc(c)+'</option>'));
   const iSel=document.getElementById(iaId);
   iSel.innerHTML='<option value="">'+prefI+'</option>';
-  IAS.forEach(i=>iSel.insertAdjacentHTML('beforeend','<option value="'+esc(i)+'">'+esc(i)+'</option>'));
+  IAS.filter(i=>i.toUpperCase()!==MULTIPLE_IA).forEach(i=>iSel.insertAdjacentHTML('beforeend','<option value="'+esc(i)+'">'+esc(i)+'</option>'));
 }
 function populateSub(selId, cat){
   const sel=document.getElementById(selId);
@@ -1763,7 +1764,7 @@ function renderEditRows(rows, offset=0){
       '<td><span class="row-num" title="ID interno: '+r.id+'">'+pos+'</span></td>'+
       '<td class="td-cat">'+esc(r.categoria)+'</td>'+
       '<td class="td-sub">'+esc(r.subcategoria)+'</td>'+
-      '<td class="td-ia">'+esc(r.ia)+'</td>'+
+      '<td class="td-ia">'+esc((r.ia||'').toUpperCase()===MULTIPLE_IA?'Multiples':r.ia)+'</td>'+
       '<td class="td-nombre">'+esc(r.nombre)+'</td>'+
       '<td>'+esc(r.contribuidor||'')+'</td>'+
       '<td class="td-premium">'+(r.premium?'<span class="premium-badge">SI</span>':'<span class="tag">NO</span>')+'</td>'+
@@ -1821,11 +1822,11 @@ function buildModalDropdowns(cat,sub,ia){
 
   const mIa=document.getElementById('m-ia');
   mIa.innerHTML='<option value="">— Selecciona —</option>';
-  IAS.forEach(i=>{
+    [...IAS.filter(i=>i.toUpperCase()!==MULTIPLE_IA), 'Multiples'].forEach(i=>{
     const o=document.createElement('option');
     o.value=norm(i); o.textContent=i; mIa.appendChild(o);
   });
-  mIa.value = iaN;
+  mIa.value = iaN===MULTIPLE_IA?'Multiples':iaN;
 }
 function populateModalSub(cat, sel){
   const s=document.getElementById('m-sub');
@@ -1921,6 +1922,8 @@ async function saveModal(){
         notas=document.getElementById('m-notas').value.trim();
   const errEl=document.getElementById('modalError');
   if(!cat||!sub||!ia||!nombre||!prompt||(modalMode==='suggestion'&&!contribuidor)){errEl.textContent='⚠ Todos los campos marcados * son obligatorios.';return;}
+  const promptIas=ia.toUpperCase()===MULTIPLE_IA ? getIasFromNotes(notas) : [ia.toUpperCase()];
+  if(ia.toUpperCase()===MULTIPLE_IA&&!promptIas.length){errEl.textContent='⚠ Para “Multiples”, especifica en Notas las IAs aplicables (ChatGPT, Claude, Gemini, Grok, NotebookLM o Perplexity).';return;}
   errEl.textContent='';
   const promptData={categoria:cat,subcategoria:sub,ia,nombre,prompt,notas,premium,contribuidor};
   try{
@@ -1930,17 +1933,25 @@ async function saveModal(){
       toast('✓ Propuesta enviada.');
       return;
     }
-    const body=JSON.stringify(promptData);
+    const expandedPrompts=promptIas.map(promptIa=>({...promptData,ia:promptIa}));
     if(editingId){
-      await sbFetch('prompts?id=eq.'+editingId,{method:'PATCH',body,prefer:'return=minimal'},true);
+      const selectedRow=_editRowCache.find(row=>row.id===editingId);
+      const existingIaRows=selectedRow ? await sbFetch('prompts?select=id,ia&categoria=eq.'+encodeURIComponent(selectedRow.categoria)+'&nombre=eq.'+encodeURIComponent(selectedRow.nombre)+'&prompt=eq.'+encodeURIComponent(selectedRow.prompt)+'&notas=eq.'+encodeURIComponent(selectedRow.notas||''),{headers:{'Range':'0-1000','Prefer':''}},false) : [];
+      const otherIaRows=(existingIaRows||[]).filter(row=>row.id!==editingId);
+      if(otherIaRows.length){
+        const ids=otherIaRows.map(row=>row.id);
+        await sbFetch('prompts?id=in.('+ids.join(',')+')',{method:'DELETE',prefer:'return=minimal'},true);
+      }
+      await sbFetch('prompts?id=eq.'+editingId,{method:'PATCH',body:JSON.stringify(expandedPrompts[0]),prefer:'return=minimal'},true);
+      if(expandedPrompts.length>1) await sbFetch('prompts',{method:'POST',body:JSON.stringify(expandedPrompts.slice(1)),prefer:'return=minimal'},true);
       toast('✓ Entrada actualizada.');
       refreshNewPromptCount();
     } else {
-      await sbFetch('prompts',{method:'POST',body,prefer:'return=minimal'},true);
+      await sbFetch('prompts',{method:'POST',body:JSON.stringify(expandedPrompts),prefer:'return=minimal'},true);
       toast('✓ Entrada añadida.');
       // Update total count
       const c=parseInt(document.getElementById('totalCount').textContent.replace(/[^0-9]/g,''))||0;
-      document.getElementById('totalCount').textContent=(c+1).toLocaleString('es-ES');
+      document.getElementById('totalCount').textContent=(c+expandedPrompts.length).toLocaleString('es-ES');
       refreshNewPromptCount();
     }
     closeModal();
@@ -1949,6 +1960,11 @@ async function saveModal(){
     if(handleAuthError(e, errEl)) return;
     errEl.textContent='Error: '+e.message;
   }
+}
+
+function getIasFromNotes(notas){
+  const matches=String(notas||'').match(/\b(?:CHATGPT|CLAUDE|GEMINI|GROK|NOTEBOOKLM|PERPLEXITY)\b/gi)||[];
+  return [...new Set(matches.map(ia=>ia.toUpperCase()))];
 }
 
 // ── DELETE ────────────────────────────────────────────────────────
@@ -2112,7 +2128,7 @@ async function processImportBuffer(buffer,filename){
   try{
     let page=0, pageSize=1000, done=false;
     while(!done){
-      const data=await sbFetch('prompts?select=id,nombre,categoria,subcategoria,ia,prompt&order=id.asc',
+      const data=await sbFetch('prompts?select=id,nombre,categoria,subcategoria,ia,prompt,notas&order=id.asc',
         {headers:{'Range':page*pageSize+'-'+(page*pageSize+pageSize-1),'Prefer':''},prefer:''},true);
       if(!data||data.length===0){done=true;}
       else{existingPrompts.push(...data);
@@ -2138,6 +2154,10 @@ async function processImportBuffer(buffer,filename){
   for(const update of plan.updates){
     try{
       await sbFetch('prompts?id=eq.'+update.id,{method:'PATCH',body:JSON.stringify(update.prompt),prefer:'return=minimal'},true);
+      if(update.additionalPrompts.length){
+        await sbFetch('prompts',{method:'POST',body:JSON.stringify(update.additionalPrompts),prefer:'return=minimal'},true);
+      added+=update.additionalPrompts.length;
+      }
       updated++;
     } catch(e){
       if(handleAuthError(e)) return;
