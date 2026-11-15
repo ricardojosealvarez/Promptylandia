@@ -118,6 +118,10 @@ textarea{resize:vertical;min-height:90px;font-size:12.5px;line-height:1.65;}
 .cval.nm{font-weight:600;font-size:13px;color:var(--accent2);}
 .cval.pr{color:var(--text-dim);font-size:11.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
 .tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:10px;font-family:var(--mono);font-weight:600;letter-spacing:.3px;white-space:nowrap;}
+.multi-ia-options{display:flex;flex-wrap:wrap;gap:6px;padding:8px;background:#0d1018;border:1px solid var(--border2);border-radius:6px;}
+.multi-ia-option{display:flex;align-items:center;gap:5px;padding:4px 7px;border:1px solid var(--border);border-radius:4px;color:var(--text-dim);font-size:11px;cursor:pointer;}
+.multi-ia-option:has(input:checked){border-color:var(--accent);color:var(--accent2);background:rgba(106,154,245,.08);}
+.multi-ia-option input{accent-color:var(--accent);}
 .tc{background:#1a2440;color:#6a9af5;border:1px solid #263560;}
 .ts{background:#1a2830;color:#5abf8a;border:1px solid #1e3830;}
 .ti{background:#281a30;color:#c57bff;border:1px solid #3a1e4a;}
@@ -329,7 +333,7 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
   <div class="tab" id="tab-users" onclick="requireUsersAdmin()">Usuarios</div>
   <div class="topbar-right">
     <div class="record-count">Total: <span id="totalCount">…</span></div>
-<button class="version-button" id="versionButton" type="button" onclick="openReleaseNotes()" aria-haspopup="dialog">v1.20.0</button>
+<button class="version-button" id="versionButton" type="button" onclick="openReleaseNotes()" aria-haspopup="dialog">v1.21.0</button>
   </div>
 </div>
 
@@ -497,7 +501,8 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
       </div>
       <div class="fg">
         <span class="flabel">IA *</span>
-        <select id="m-ia"><option value="">— Selecciona —</option></select>
+        <div id="m-ia-options" class="multi-ia-options" role="group" aria-label="Selecciona una o más IAs"></div>
+        <div id="m-ia-error" style="display:none;color:var(--red);font-size:11px;margin-top:5px;">Selecciona al menos una IA.</div>
         <div class="new-val-row" id="newIaRow" style="display:none">
           <input type="text" id="newIaInput" placeholder="Nueva IA…" />
           <button onclick="addNewIa()">&#x2B; Añadir</button>
@@ -596,9 +601,9 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
 <div class="toast" id="toast"></div>
 
 <script src="scripts/postgrest-search.js"></script>
-<script src="scripts/release-notes-1.18.0.js?v=1.20.0"></script>
+<script src="scripts/release-notes-1.18.0.js?v=1.21.0"></script>
 <script src="scripts/prompt-novelty.js"></script>
-<script src="scripts/import-actions.js?v=1.20.0"></script>
+<script src="scripts/import-actions.js?v=1.21.0"></script>
 <script src="scripts/prompt-suggestions.js?v=1.18.0"></script>
 <script src="scripts/featured-novelty.js?v=1.14.3"></script>
 <script src="scripts/auth-session.js"></script>
@@ -1778,7 +1783,17 @@ function renderEditRows(rows, offset=0){
 }
 
 // Safe wrappers that retrieve row data from cache by index
-function openModalByIdx(i){ openModal(_editRowCache[i]); }
+async function openModalByIdx(i){
+  const row=_editRowCache[i];
+  if(!row) return;
+  try{
+    const siblings=await sbFetch(buildSamePromptQuery(row,'id,ia'),{headers:{'Range':'0-1000','Prefer':''}},false);
+    openModal({...row,iaValues:[...new Set((siblings||[]).map(item=>item.ia))]});
+  } catch(e){
+    if(handleAuthError(e)) return;
+    toast('No se pudieron cargar las IAs del prompt: '+e.message,true);
+  }
+}
 function askDeleteByIdx(i){
   const r=_editRowCache[i];
   askDelete(r.id, r.nombre);
@@ -1808,6 +1823,15 @@ function renderPag(containerId, current, total, callbackName){
 }
 
 // ── MODAL ─────────────────────────────────────────────────────────
+function buildSamePromptQuery(row,select='*'){
+  return 'prompts?select='+select+
+    '&categoria=eq.'+encodeURIComponent(row.categoria)+
+    '&subcategoria=eq.'+encodeURIComponent(row.subcategoria)+
+    '&nombre=eq.'+encodeURIComponent(row.nombre)+
+    '&prompt=eq.'+encodeURIComponent(row.prompt)+
+    '&order=id.asc';
+}
+
 function buildModalDropdowns(cat,sub,ia){
   const catN=norm(cat), subN=norm(sub), iaN=norm(ia);
   const mCat=document.getElementById('m-cat');
@@ -1820,13 +1844,24 @@ function buildModalDropdowns(cat,sub,ia){
 
   populateModalSub(catN, subN);
 
-  const mIa=document.getElementById('m-ia');
-  mIa.innerHTML='<option value="">— Selecciona —</option>';
-    [...IAS.filter(i=>i.toUpperCase()!==MULTIPLE_IA), 'Multiples'].forEach(i=>{
-    const o=document.createElement('option');
-    o.value=norm(i); o.textContent=i; mIa.appendChild(o);
+  const selectedIas=arguments[3]&&arguments[3].length ? arguments[3] : [iaN];
+  const options=document.getElementById('m-ia-options');
+  options.innerHTML='';
+  IAS.filter(i=>i.toUpperCase()!==MULTIPLE_IA).forEach((value,index)=>{
+    const label=document.createElement('label');
+    label.className='multi-ia-option';
+    const checkbox=document.createElement('input');
+    checkbox.type='checkbox';
+    checkbox.name='m-ia';
+    checkbox.value=norm(value);
+    checkbox.checked=selectedIas.some(selected=>norm(selected).toUpperCase()===norm(value).toUpperCase());
+    checkbox.id='m-ia-'+index;
+    const text=document.createElement('span');
+    text.textContent=value;
+    label.append(checkbox,text);
+    options.appendChild(label);
   });
-  mIa.value = iaN===MULTIPLE_IA?'Multiples':iaN;
+  document.getElementById('m-ia-error').style.display='none';
 }
 function populateModalSub(cat, sel){
   const s=document.getElementById('m-sub');
@@ -1866,9 +1901,7 @@ function addNewSub(){
 function addNewIa(){
   const v=document.getElementById('newIaInput').value.trim().toUpperCase(); if(!v){toast('Escribe la IA.',true);return;}
   if(!IAS.includes(v)){IAS.push(v);IAS.sort();}
-  const sel=document.getElementById('m-ia');
-  if(![...sel.options].some(o=>o.value===v)) sel.insertAdjacentHTML('beforeend','<option value="'+esc(v)+'">'+esc(v)+'</option>');
-  sel.value=v;
+  buildModalDropdowns(document.getElementById('m-cat').value,document.getElementById('m-sub').value,v,[...document.querySelectorAll('input[name="m-ia"]:checked')].map(input=>input.value).concat(v));
   document.getElementById('chkNewIa').checked=false;
   document.getElementById('newIaRow').style.display='none';
   document.getElementById('newIaInput').value='';
@@ -1887,7 +1920,7 @@ function openModal(rec){
     document.getElementById('new'+x+'Input').value='';
   });
   const r = rec || {categoria:'',subcategoria:'',ia:'',nombre:'',prompt:'',notas:'',premium:false,contribuidor:''};
-  buildModalDropdowns(r.categoria, r.subcategoria, r.ia);
+  buildModalDropdowns(r.categoria, r.subcategoria, r.ia, r.iaValues);
   document.getElementById('m-nombre').value=r.nombre;
   document.getElementById('m-contribuidor').value=r.contribuidor||'';
   document.getElementById('m-contribuidor-label').textContent='Contribuidor';
@@ -1914,36 +1947,43 @@ function closeModal(){ document.getElementById('modalOverlay').classList.remove(
 async function saveModal(){
   const cat=document.getElementById('m-cat').value.trim(),
         sub=document.getElementById('m-sub').value.trim(),
-        ia=document.getElementById('m-ia').value.trim(),
+        ias=[...document.querySelectorAll('input[name="m-ia"]:checked')].map(input=>input.value.trim().toUpperCase()),
         nombre=document.getElementById('m-nombre').value.trim(),
         contribuidor=document.getElementById('m-contribuidor').value.trim(),
         premium=document.getElementById('m-premium').checked,
         prompt=document.getElementById('m-prompt').value.trim(),
         notas=document.getElementById('m-notas').value.trim();
   const errEl=document.getElementById('modalError');
-  if(!cat||!sub||!ia||!nombre||!prompt||(modalMode==='suggestion'&&!contribuidor)){errEl.textContent='⚠ Todos los campos marcados * son obligatorios.';return;}
-  const promptIas=ia.toUpperCase()===MULTIPLE_IA ? getIasFromNotes(notas) : [ia.toUpperCase()];
-  if(ia.toUpperCase()===MULTIPLE_IA&&!promptIas.length){errEl.textContent='⚠ Para “Multiples”, especifica en Notas las IAs aplicables (ChatGPT, Claude, Gemini, Grok, NotebookLM o Perplexity).';return;}
+  document.getElementById('m-ia-error').style.display=ias.length?'none':'block';
+  if(!cat||!sub||!ias.length||!nombre||!prompt||(modalMode==='suggestion'&&!contribuidor)){errEl.textContent='⚠ Completa los campos obligatorios y selecciona al menos una IA.';return;}
   errEl.textContent='';
-  const promptData={categoria:cat,subcategoria:sub,ia,nombre,prompt,notas,premium,contribuidor};
+  const promptData={categoria:cat,subcategoria:sub,nombre,prompt,notas,premium,contribuidor};
   try{
     if(modalMode==='suggestion'){
-      await callProxyAction({action:'createPromptSuggestion',suggestion:promptData});
+      if(ias.length!==1){errEl.textContent='⚠ Las propuestas deben indicar una sola IA.';return;}
+      await callProxyAction({action:'createPromptSuggestion',suggestion:{...promptData,ia:ias[0]}});
       closeModal();
       toast('✓ Propuesta enviada.');
       return;
     }
-    const expandedPrompts=promptIas.map(promptIa=>({...promptData,ia:promptIa}));
+    const expandedPrompts=ias.map(promptIa=>({...promptData,ia:promptIa}));
     if(editingId){
       const selectedRow=_editRowCache.find(row=>row.id===editingId);
-      const existingIaRows=selectedRow ? await sbFetch('prompts?select=id,ia&categoria=eq.'+encodeURIComponent(selectedRow.categoria)+'&nombre=eq.'+encodeURIComponent(selectedRow.nombre)+'&prompt=eq.'+encodeURIComponent(selectedRow.prompt)+'&notas=eq.'+encodeURIComponent(selectedRow.notas||''),{headers:{'Range':'0-1000','Prefer':''}},false) : [];
-      const otherIaRows=(existingIaRows||[]).filter(row=>row.id!==editingId);
-      if(otherIaRows.length){
-        const ids=otherIaRows.map(row=>row.id);
-        await sbFetch('prompts?id=in.('+ids.join(',')+')',{method:'DELETE',prefer:'return=minimal'},true);
+      const existingIaRows=selectedRow ? await sbFetch(buildSamePromptQuery(selectedRow,'id,ia'),{headers:{'Range':'0-1000','Prefer':''}},false) : [];
+      const existingByIa=new Map((existingIaRows||[]).map(row=>[row.ia.toUpperCase(),row.id]));
+      const retainedIds=[];
+      const addedPrompts=[];
+      expandedPrompts.forEach(expanded=>{
+        const existingId=existingByIa.get(expanded.ia);
+        if(existingId) retainedIds.push({id:existingId,ia:expanded.ia});
+        else addedPrompts.push(expanded);
+      });
+      for(const retained of retainedIds){
+        await sbFetch('prompts?id=eq.'+retained.id,{method:'PATCH',body:JSON.stringify({...promptData,ia:retained.ia}),prefer:'return=minimal'},true);
       }
-      await sbFetch('prompts?id=eq.'+editingId,{method:'PATCH',body:JSON.stringify(expandedPrompts[0]),prefer:'return=minimal'},true);
-      if(expandedPrompts.length>1) await sbFetch('prompts',{method:'POST',body:JSON.stringify(expandedPrompts.slice(1)),prefer:'return=minimal'},true);
+      if(addedPrompts.length) await sbFetch('prompts',{method:'POST',body:JSON.stringify(addedPrompts),prefer:'return=minimal'},true);
+      const removeIds=(existingIaRows||[]).filter(row=>!ias.includes(row.ia.toUpperCase())).map(row=>row.id);
+      if(removeIds.length) await sbFetch('prompts?id=in.('+removeIds.join(',')+')',{method:'DELETE',prefer:'return=minimal'},true);
       toast('✓ Entrada actualizada.');
       refreshNewPromptCount();
     } else {
@@ -1960,11 +2000,6 @@ async function saveModal(){
     if(handleAuthError(e, errEl)) return;
     errEl.textContent='Error: '+e.message;
   }
-}
-
-function getIasFromNotes(notas){
-  const matches=String(notas||'').match(/\b(?:CHATGPT|CLAUDE|GEMINI|GROK|NOTEBOOKLM|PERPLEXITY)\b/gi)||[];
-  return [...new Set(matches.map(ia=>ia.toUpperCase()))];
 }
 
 // ── DELETE ────────────────────────────────────────────────────────
@@ -2153,11 +2188,15 @@ async function processImportBuffer(buffer,filename){
   }
   for(const update of plan.updates){
     try{
-      await sbFetch('prompts?id=eq.'+update.id,{method:'PATCH',body:JSON.stringify(update.prompt),prefer:'return=minimal'},true);
+      for(const retained of update.retainedUpdates||[{id:update.id,prompt:update.prompt}]){
+        await sbFetch('prompts?id=eq.'+retained.id,{method:'PATCH',body:JSON.stringify(retained.prompt),prefer:'return=minimal'},true);
+      }
       if(update.additionalPrompts.length){
         await sbFetch('prompts',{method:'POST',body:JSON.stringify(update.additionalPrompts),prefer:'return=minimal'},true);
-      added+=update.additionalPrompts.length;
+        added+=update.additionalPrompts.length;
       }
+      const removeIds=update.removeIds||[];
+      if(removeIds.length) await sbFetch('prompts?id=in.('+removeIds.join(',')+')',{method:'DELETE',prefer:'return=minimal'},true);
       updated++;
     } catch(e){
       if(handleAuthError(e)) return;
