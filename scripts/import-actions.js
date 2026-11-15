@@ -16,6 +16,29 @@
   ]);
 
   const normalizeKey = (value) => String(value || '').trim().normalize('NFC').toLowerCase();
+  const MULTIPLE_IA = 'MULTIPLES';
+
+  const getNotedIas = (notes) => {
+    const notedIas = String(notes || '').match(/\b(?:CHATGPT|CLAUDE|GEMINI|GROK|NOTEBOOKLM|PERPLEXITY)\b/gi) || [];
+    return [...new Set(notedIas.map((ia) => ia.toUpperCase()))];
+  };
+
+  const expandPromptIas = (prompt) => {
+    if (String(prompt.ia || '').trim().toUpperCase() !== MULTIPLE_IA) return [prompt];
+    const ias = getNotedIas(prompt.notas);
+    if (!ias.length) throw new Error('Para “Multiples”, NOTAS debe especificar las IAs aplicables');
+    return ias.map((ia) => ({...prompt, ia}));
+  };
+
+  const expandLegacyPrompt = (prompt) => {
+    const notedIas = getNotedIas(prompt.notas);
+    if (notedIas.length) return notedIas.map((ia) => ({...prompt, ia}));
+    if (/^imágenes\s*\/\s*vídeo$/i.test(prompt.categoria)) {
+      return ['CHATGPT', 'GEMINI'].map((ia) => ({...prompt, ia}));
+    }
+    const defaultIas = ['CHATGPT', 'CLAUDE', 'GEMINI', 'GROK', 'NOTEBOOKLM', 'PERPLEXITY'];
+    return defaultIas.map((ia) => ({...prompt, ia}));
+  };
 
   const parsePremium = (value) => {
     const normalized = String(value || '').trim().toUpperCase();
@@ -144,7 +167,7 @@
           }
 
           idsByKey.set(promptKey, null);
-          inserts.push(prompt);
+          inserts.push(...expandPromptIas(prompt));
           return;
         }
 
@@ -188,7 +211,8 @@
         idsByKey.delete(oldKey);
         idsByKey.set(newKey, target.id);
         updatedIds.add(target.id);
-        updates.push({id: target.id, rowNumber, oldName, prompt});
+        const expandedPrompts = expandPromptIas(prompt);
+        updates.push({id: target.id, rowNumber, oldName, prompt: expandedPrompts[0], additionalPrompts: expandedPrompts.slice(1)});
       } catch (error) {
         errors.push(`Fila ${rowNumber}: ${error.message}`);
       }
@@ -197,5 +221,5 @@
     return {inserts, updates, skipped, errors};
   };
 
-  return Object.freeze({BAJA_COLUMNS, REQUIRED_COLUMNS, createBajaPlan, createImportPlan, getColumnMap, getMissingBajaColumns, getMissingColumns});
+  return Object.freeze({BAJA_COLUMNS, REQUIRED_COLUMNS, createBajaPlan, createImportPlan, expandLegacyPrompt, getColumnMap, getMissingBajaColumns, getMissingColumns});
 });
