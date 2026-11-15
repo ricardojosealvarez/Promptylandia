@@ -16,6 +16,29 @@
   ]);
 
   const normalizeKey = (value) => String(value || '').trim().normalize('NFC').toLowerCase();
+  const MULTIPLE_IA = 'MULTIPLES';
+
+  const getNotedIas = (notes) => {
+    const notedIas = String(notes || '').match(/\b(?:CHATGPT|CLAUDE|GEMINI|GROK|NOTEBOOKLM|PERPLEXITY)\b/gi) || [];
+    return [...new Set(notedIas.map((ia) => ia.toUpperCase()))];
+  };
+
+  const expandPromptIas = (prompt) => {
+    if (String(prompt.ia || '').trim().toUpperCase() !== MULTIPLE_IA) return [{...prompt, ia: String(prompt.ia).trim().toUpperCase()}];
+    const ias = getNotedIas(prompt.notas);
+    if (!ias.length) throw new Error('Para “Multiples”, NOTAS debe especificar las IAs aplicables');
+    return ias.map((ia) => ({...prompt, ia}));
+  };
+
+  const expandLegacyPrompt = (prompt) => {
+    const notedIas = getNotedIas(prompt.notas);
+    if (notedIas.length) return notedIas.map((ia) => ({...prompt, ia}));
+    if (/^imágenes\s*\/\s*vídeo$/i.test(prompt.categoria)) {
+      return ['CHATGPT', 'GEMINI'].map((ia) => ({...prompt, ia}));
+    }
+    const defaultIas = ['CHATGPT', 'CLAUDE', 'GEMINI', 'GROK', 'NOTEBOOKLM', 'PERPLEXITY'];
+    return defaultIas.map((ia) => ({...prompt, ia}));
+  };
 
   const parsePremium = (value) => {
     const normalized = String(value || '').trim().toUpperCase();
@@ -144,7 +167,7 @@
           }
 
           idsByKey.set(promptKey, null);
-          inserts.push(prompt);
+          inserts.push(...expandPromptIas(prompt));
           return;
         }
 
@@ -155,11 +178,17 @@
           return;
         }
 
-        const matches = promptsByName.get(normalizeKey(oldName)) || [];
-        if (matches.length === 0) {
+        const nameMatches = promptsByName.get(normalizeKey(oldName)) || [];
+        if (nameMatches.length === 0) {
           errors.push(`Fila ${rowNumber}: no existe el prompt "${oldName}"`);
           return;
         }
+        const logicalMatches = new Map();
+        nameMatches.forEach((candidate) => {
+          const key = [candidate.categoria,candidate.subcategoria,candidate.prompt].map(normalizeKey).join('||');
+          if (!logicalMatches.has(key)) logicalMatches.set(key, candidate);
+        });
+        const matches = [...logicalMatches.values()];
         if (matches.length > 1) {
           errors.push(`Fila ${rowNumber}: hay varios prompts llamados "${oldName}"`);
           return;
@@ -188,7 +217,27 @@
         idsByKey.delete(oldKey);
         idsByKey.set(newKey, target.id);
         updatedIds.add(target.id);
-        updates.push({id: target.id, rowNumber, oldName, prompt});
+        const expandedPrompts = expandPromptIas(prompt);
+        const siblings = existingPrompts.filter((candidate) =>
+          normalizeKey(candidate.nombre) === normalizeKey(target.nombre) &&
+          normalizeKey(candidate.categoria) === normalizeKey(target.categoria) &&
+          normalizeKey(candidate.subcategoria) === normalizeKey(target.subcategoria) &&
+          normalizeKey(candidate.prompt) === normalizeKey(target.prompt));
+        const siblingByIa = new Map(siblings.map((candidate) => [String(candidate.ia || '').toUpperCase(), candidate.id]));
+        const retainedIds = expandedPrompts
+          .map((candidate) => siblingByIa.get(candidate.ia))
+          .filter((id) => id !== undefined);
+        const addedPrompts = expandedPrompts.filter((candidate) => !siblingByIa.has(candidate.ia));
+        updates.push({
+          id: target.id,
+          rowNumber,
+          oldName,
+          prompt: {...prompt, ia: retainedIds.length ? expandedPrompts.find(candidate=>siblingByIa.get(candidate.ia)===target.id)?.ia || expandedPrompts[0].ia : expandedPrompts[0].ia},
+          retainedUpdates: expandedPrompts.filter((candidate) => siblingByIa.has(candidate.ia)).map((candidate) => ({id:siblingByIa.get(candidate.ia),prompt:candidate})),
+          additionalPrompts: addedPrompts,
+          removeIds: siblings.filter((candidate) => !expandedPrompts.some(expanded => expanded.ia===String(candidate.ia||'').toUpperCase())).map(candidate=>candidate.id),
+          targetIas: expandedPrompts.map((candidate) => candidate.ia),
+        });
       } catch (error) {
         errors.push(`Fila ${rowNumber}: ${error.message}`);
       }
@@ -197,5 +246,5 @@
     return {inserts, updates, skipped, errors};
   };
 
-  return Object.freeze({BAJA_COLUMNS, REQUIRED_COLUMNS, createBajaPlan, createImportPlan, getColumnMap, getMissingBajaColumns, getMissingColumns});
+  return Object.freeze({BAJA_COLUMNS, REQUIRED_COLUMNS, createBajaPlan, createImportPlan, expandLegacyPrompt, getColumnMap, getMissingBajaColumns, getMissingColumns});
 });

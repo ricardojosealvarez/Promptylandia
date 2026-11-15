@@ -118,6 +118,10 @@ textarea{resize:vertical;min-height:90px;font-size:12.5px;line-height:1.65;}
 .cval.nm{font-weight:600;font-size:13px;color:var(--accent2);}
 .cval.pr{color:var(--text-dim);font-size:11.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
 .tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:10px;font-family:var(--mono);font-weight:600;letter-spacing:.3px;white-space:nowrap;}
+.multi-ia-options{display:flex;flex-wrap:wrap;gap:6px;padding:8px;background:#0d1018;border:1px solid var(--border2);border-radius:6px;}
+.multi-ia-option{display:flex;align-items:center;gap:5px;padding:4px 7px;border:1px solid var(--border);border-radius:4px;color:var(--text-dim);font-size:11px;cursor:pointer;}
+.multi-ia-option:has(input:checked){border-color:var(--accent);color:var(--accent2);background:rgba(106,154,245,.08);}
+.multi-ia-option input{accent-color:var(--accent);}
 .tc{background:#1a2440;color:#6a9af5;border:1px solid #263560;}
 .ts{background:#1a2830;color:#5abf8a;border:1px solid #1e3830;}
 .ti{background:#281a30;color:#c57bff;border:1px solid #3a1e4a;}
@@ -329,7 +333,7 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
   <div class="tab" id="tab-users" onclick="requireUsersAdmin()">Usuarios</div>
   <div class="topbar-right">
     <div class="record-count">Total: <span id="totalCount">…</span></div>
-    <button class="version-button" id="versionButton" type="button" onclick="openReleaseNotes()" aria-haspopup="dialog">v1.19.0</button>
+<button class="version-button" id="versionButton" type="button" onclick="openReleaseNotes()" aria-haspopup="dialog">v1.21.0</button>
   </div>
 </div>
 
@@ -497,7 +501,8 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
       </div>
       <div class="fg">
         <span class="flabel">IA *</span>
-        <select id="m-ia"><option value="">— Selecciona —</option></select>
+        <div id="m-ia-options" class="multi-ia-options" role="group" aria-label="Selecciona una o más IAs"></div>
+        <div id="m-ia-error" style="display:none;color:var(--red);font-size:11px;margin-top:5px;">Selecciona al menos una IA.</div>
         <div class="new-val-row" id="newIaRow" style="display:none">
           <input type="text" id="newIaInput" placeholder="Nueva IA…" />
           <button onclick="addNewIa()">&#x2B; Añadir</button>
@@ -596,9 +601,9 @@ mark{background:rgba(245,166,35,.25);color:var(--amber);border-radius:2px;paddin
 <div class="toast" id="toast"></div>
 
 <script src="scripts/postgrest-search.js"></script>
-<script src="scripts/release-notes-1.18.0.js?v=1.19.0"></script>
+<script src="scripts/release-notes-1.18.0.js?v=1.21.0"></script>
 <script src="scripts/prompt-novelty.js"></script>
-<script src="scripts/import-actions.js?v=1.19.0"></script>
+<script src="scripts/import-actions.js?v=1.21.0"></script>
 <script src="scripts/prompt-suggestions.js?v=1.18.0"></script>
 <script src="scripts/featured-novelty.js?v=1.14.3"></script>
 <script src="scripts/auth-session.js"></script>
@@ -610,7 +615,8 @@ const PUBLIC_APP_URL   = 'https://ricardojosealvarez.github.io/Promptylandia/';
 // ─────────────────────────────────────────────────────────────────
 
 const CATS   = ["Aprendizaje y Educación", "Ciencia y Tecnología", "Creación de Imágenes", "Cultura y Ocio", "Desarrollo personal", "Empresas y Marketing", "Escritura Creativa", "Imágenes / Vídeo", "Meta-Prompt", "Personas y Roles", "Programación y Desarrollo", "Resúmenes y Análisis", "Traducción y Lingüística"];
-const IAS    = ["CHATGPT", "CLAUDE", "GEMINI", "GROK", "NOTEBOOKLM", "Multiples", "PERPLEXITY"];
+const IAS    = ["CHATGPT", "CLAUDE", "GEMINI", "GROK", "NOTEBOOKLM", "PERPLEXITY"];
+const MULTIPLE_IA = 'MULTIPLES';
 const SUBCATS= {"Aprendizaje y Educación": ["Desarrollo de producto", "Diseño e ingeniería de producto", "Docencia", "Escritura y edición", "Estudio", "Idiomas", "Investigación", "Presentaciones", "Resumen", "Vida universitaria"], "Ciencia y Tecnología": ["Análisis", "Análisis de datos", "Auditoría", "Desarrollo de software", "Diseño web", "Docencia", "Hojas de Cálculo", "Ingeniería de aseguramiento de la calidad", "Investigación", "Investigación de mercado", "Legal", "Redes Sociales", "Resumen", "Seguridad"], "Creación de Imágenes": ["Análisis", "Arquitectura", "Diseño gráfico", "Diseño web", "Email marketing", "Guión", "Marketing de producto", "Presentaciones", "Publicidad", "Redes Sociales", "YouTube / Vídeo"], "Cultura y Ocio": ["Análisis", "Autores", "Eventos", "Guión", "Idiomas", "Viajes"], "Desarrollo personal": ["Análisis", "Autores", "CRO", "Coaching", "Desarrollo de producto", "Diseño e ingeniería de producto", "Diseño web", "Docencia", "Empleo", "Empleo, Redes Sociales", "Estudio", "Finanzas", "Finanzas / Inversión", "Guión", "Idiomas", "Legal", "Periodismo", "Productividad / Hábitos", "Redes Sociales", "Relaciones", "Salud y bienestar", "Terapia", "Vida universitaria"], "Empresas y Marketing": ["Análisis", "Análisis de datos", "Atención al cliente", "Auditoría", "Autores", "Blogging", "CRO", "Cadena de suministro", "Coaching", "Contabilidad", "Copywriting", "Creación de contenido", "Desarrollo de apps móviles", "Desarrollo de producto", "Desarrollo de software", "Diseño e ingeniería de producto", "Diseño gráfico", "Diseño web", "Docencia", "Email marketing", "Empleo", "Emprendimiento", "Escritura y edición", "Estrategia creativa", "Estudio", "Eventos", "Finanzas", "Finanzas / Inversión", "Guión", "Hojas de Cálculo", "Investigación", "Investigación de mercado", "Legal", "Marketing de producto", "Novela", "Periodismo", "Presentaciones", "Productividad / Hábitos", "Publicidad", "Redes Sociales", "Relaciones públicas", "Resumen", "SEO", "SOPs", "Sistemas embebidos e IoT", "YouTube"], "Escritura Creativa": ["Análisis", "Autores", "Blogging", "Diseño web", "Escritura y edición", "Novela", "Periodismo"], "Imágenes / Vídeo": ["Desarrollo de apps móviles", "Diseño web", "Finanzas / Inversión", "Redes Sociales", "YouTube / Vídeo"], "Meta-Prompt": ["Análisis", "Copywriting", "Docencia", "Email marketing", "Empleo", "Investigación"], "Personas y Roles": ["Análisis", "Arquitectura", "Autores", "Blogging", "Ciberseguridad", "Coaching", "Creación de contenido", "Desarrollo de IA y ML", "Diseño e ingeniería de producto", "Diseño web", "Docencia", "Empleo", "Escritura y edición", "Estrategia creativa", "Estudio", "Finanzas / Inversión", "Guión", "Idiomas", "Investigación", "Legal", "Productividad / Hábitos", "Relaciones públicas", "SOPs", "Salud y bienestar", "Terapia", "Viajes", "Vida universitaria"], "Programación y Desarrollo": ["Análisis", "Análisis de datos", "Atención al cliente", "Auditoría", "Autores", "BBDD", "Ciberseguridad", "Ciencia de datos y aprendizaje automático", "Cloud Computing y DevOps", "Coaching", "Desarrollo de IA y ML", "Desarrollo de apps móviles", "Desarrollo de software", "Desarrollo web", "Diseño e ingeniería de producto", "Diseño web", "Docencia", "Email marketing", "Empleo", "Escritura y edición", "Estudio", "Finanzas", "Guión", "Idiomas", "Ingeniería de aseguramiento de la calidad", "Ingeniería de datos y bases de datos", "Ingeniería de hardware", "Ingeniería de sistemas", "Investigación", "Investigación de mercado", "Legal", "Novela", "Periodismo", "Presentaciones", "Productividad / Hábitos", "Programación", "Redes y seguridad", "Resumen", "Robótica y automatización", "SOPs", "Seguridad / Legal", "Sistemas embebidos e IoT"], "Resúmenes y Análisis": ["Análisis", "Análisis de datos", "Copywriting", "Diseño e ingeniería de producto", "Diseño web", "Email marketing", "Escritura y edición", "Finanzas / Inversión", "Ingeniería de aseguramiento de la calidad", "Investigación", "Investigación de mercado", "Legal", "Resumen", "Seguridad / Legal"], "Traducción y Lingüística": ["Escritura y edición", "Idiomas", "Seguridad / Legal"]};
 const PAGE_SIZE      = 50;
 const EDIT_PAGE_SIZE = 100;
@@ -838,7 +844,7 @@ async function loadMeta(){
     if(!catsSet.size) return;
     // Overwrite globals — all values now NFC normalized
     CATS.length=0; [...catsSet].sort().forEach(c=>CATS.push(c));
-    IAS.length=0;  [...iasSet].sort().forEach(i=>IAS.push(i));
+    IAS.length=0;  [...iasSet].filter(i=>i.toUpperCase()!==MULTIPLE_IA).sort().forEach(i=>IAS.push(i));
     Object.keys(SUBCATS).forEach(k=>delete SUBCATS[k]);
     Object.keys(subMap).forEach(c=>{ SUBCATS[c]=[...subMap[c]].sort(); });
   } catch(e){ console.warn('loadMeta failed, using static fallback:', e.message); }
@@ -995,7 +1001,7 @@ function buildDropdowns(catId, iaId, withAll){
   CATS.forEach(c=>cSel.insertAdjacentHTML('beforeend','<option value="'+esc(c)+'">'+esc(c)+'</option>'));
   const iSel=document.getElementById(iaId);
   iSel.innerHTML='<option value="">'+prefI+'</option>';
-  IAS.forEach(i=>iSel.insertAdjacentHTML('beforeend','<option value="'+esc(i)+'">'+esc(i)+'</option>'));
+  IAS.filter(i=>i.toUpperCase()!==MULTIPLE_IA).forEach(i=>iSel.insertAdjacentHTML('beforeend','<option value="'+esc(i)+'">'+esc(i)+'</option>'));
 }
 function populateSub(selId, cat){
   const sel=document.getElementById(selId);
@@ -1763,7 +1769,7 @@ function renderEditRows(rows, offset=0){
       '<td><span class="row-num" title="ID interno: '+r.id+'">'+pos+'</span></td>'+
       '<td class="td-cat">'+esc(r.categoria)+'</td>'+
       '<td class="td-sub">'+esc(r.subcategoria)+'</td>'+
-      '<td class="td-ia">'+esc(r.ia)+'</td>'+
+      '<td class="td-ia">'+esc((r.ia||'').toUpperCase()===MULTIPLE_IA?'Multiples':r.ia)+'</td>'+
       '<td class="td-nombre">'+esc(r.nombre)+'</td>'+
       '<td>'+esc(r.contribuidor||'')+'</td>'+
       '<td class="td-premium">'+(r.premium?'<span class="premium-badge">SI</span>':'<span class="tag">NO</span>')+'</td>'+
@@ -1777,7 +1783,17 @@ function renderEditRows(rows, offset=0){
 }
 
 // Safe wrappers that retrieve row data from cache by index
-function openModalByIdx(i){ openModal(_editRowCache[i]); }
+async function openModalByIdx(i){
+  const row=_editRowCache[i];
+  if(!row) return;
+  try{
+    const siblings=await sbFetch(buildSamePromptQuery(row,'id,ia'),{headers:{'Range':'0-1000','Prefer':''}},false);
+    openModal({...row,iaValues:[...new Set((siblings||[]).map(item=>item.ia))]});
+  } catch(e){
+    if(handleAuthError(e)) return;
+    toast('No se pudieron cargar las IAs del prompt: '+e.message,true);
+  }
+}
 function askDeleteByIdx(i){
   const r=_editRowCache[i];
   askDelete(r.id, r.nombre);
@@ -1807,6 +1823,15 @@ function renderPag(containerId, current, total, callbackName){
 }
 
 // ── MODAL ─────────────────────────────────────────────────────────
+function buildSamePromptQuery(row,select='*'){
+  return 'prompts?select='+select+
+    '&categoria=eq.'+encodeURIComponent(row.categoria)+
+    '&subcategoria=eq.'+encodeURIComponent(row.subcategoria)+
+    '&nombre=eq.'+encodeURIComponent(row.nombre)+
+    '&prompt=eq.'+encodeURIComponent(row.prompt)+
+    '&order=id.asc';
+}
+
 function buildModalDropdowns(cat,sub,ia){
   const catN=norm(cat), subN=norm(sub), iaN=norm(ia);
   const mCat=document.getElementById('m-cat');
@@ -1819,13 +1844,24 @@ function buildModalDropdowns(cat,sub,ia){
 
   populateModalSub(catN, subN);
 
-  const mIa=document.getElementById('m-ia');
-  mIa.innerHTML='<option value="">— Selecciona —</option>';
-  IAS.forEach(i=>{
-    const o=document.createElement('option');
-    o.value=norm(i); o.textContent=i; mIa.appendChild(o);
+  const selectedIas=arguments[3]&&arguments[3].length ? arguments[3] : [iaN];
+  const options=document.getElementById('m-ia-options');
+  options.innerHTML='';
+  IAS.filter(i=>i.toUpperCase()!==MULTIPLE_IA).forEach((value,index)=>{
+    const label=document.createElement('label');
+    label.className='multi-ia-option';
+    const checkbox=document.createElement('input');
+    checkbox.type='checkbox';
+    checkbox.name='m-ia';
+    checkbox.value=norm(value);
+    checkbox.checked=selectedIas.some(selected=>norm(selected).toUpperCase()===norm(value).toUpperCase());
+    checkbox.id='m-ia-'+index;
+    const text=document.createElement('span');
+    text.textContent=value;
+    label.append(checkbox,text);
+    options.appendChild(label);
   });
-  mIa.value = iaN;
+  document.getElementById('m-ia-error').style.display='none';
 }
 function populateModalSub(cat, sel){
   const s=document.getElementById('m-sub');
@@ -1865,9 +1901,7 @@ function addNewSub(){
 function addNewIa(){
   const v=document.getElementById('newIaInput').value.trim().toUpperCase(); if(!v){toast('Escribe la IA.',true);return;}
   if(!IAS.includes(v)){IAS.push(v);IAS.sort();}
-  const sel=document.getElementById('m-ia');
-  if(![...sel.options].some(o=>o.value===v)) sel.insertAdjacentHTML('beforeend','<option value="'+esc(v)+'">'+esc(v)+'</option>');
-  sel.value=v;
+  buildModalDropdowns(document.getElementById('m-cat').value,document.getElementById('m-sub').value,v,[...document.querySelectorAll('input[name="m-ia"]:checked')].map(input=>input.value).concat(v));
   document.getElementById('chkNewIa').checked=false;
   document.getElementById('newIaRow').style.display='none';
   document.getElementById('newIaInput').value='';
@@ -1886,7 +1920,7 @@ function openModal(rec){
     document.getElementById('new'+x+'Input').value='';
   });
   const r = rec || {categoria:'',subcategoria:'',ia:'',nombre:'',prompt:'',notas:'',premium:false,contribuidor:''};
-  buildModalDropdowns(r.categoria, r.subcategoria, r.ia);
+  buildModalDropdowns(r.categoria, r.subcategoria, r.ia, r.iaValues);
   document.getElementById('m-nombre').value=r.nombre;
   document.getElementById('m-contribuidor').value=r.contribuidor||'';
   document.getElementById('m-contribuidor-label').textContent='Contribuidor';
@@ -1913,34 +1947,51 @@ function closeModal(){ document.getElementById('modalOverlay').classList.remove(
 async function saveModal(){
   const cat=document.getElementById('m-cat').value.trim(),
         sub=document.getElementById('m-sub').value.trim(),
-        ia=document.getElementById('m-ia').value.trim(),
+        ias=[...document.querySelectorAll('input[name="m-ia"]:checked')].map(input=>input.value.trim().toUpperCase()),
         nombre=document.getElementById('m-nombre').value.trim(),
         contribuidor=document.getElementById('m-contribuidor').value.trim(),
         premium=document.getElementById('m-premium').checked,
         prompt=document.getElementById('m-prompt').value.trim(),
         notas=document.getElementById('m-notas').value.trim();
   const errEl=document.getElementById('modalError');
-  if(!cat||!sub||!ia||!nombre||!prompt||(modalMode==='suggestion'&&!contribuidor)){errEl.textContent='⚠ Todos los campos marcados * son obligatorios.';return;}
+  document.getElementById('m-ia-error').style.display=ias.length?'none':'block';
+  if(!cat||!sub||!ias.length||!nombre||!prompt||(modalMode==='suggestion'&&!contribuidor)){errEl.textContent='⚠ Completa los campos obligatorios y selecciona al menos una IA.';return;}
   errEl.textContent='';
-  const promptData={categoria:cat,subcategoria:sub,ia,nombre,prompt,notas,premium,contribuidor};
+  const promptData={categoria:cat,subcategoria:sub,nombre,prompt,notas,premium,contribuidor};
   try{
     if(modalMode==='suggestion'){
-      await callProxyAction({action:'createPromptSuggestion',suggestion:promptData});
+      if(ias.length!==1){errEl.textContent='⚠ Las propuestas deben indicar una sola IA.';return;}
+      await callProxyAction({action:'createPromptSuggestion',suggestion:{...promptData,ia:ias[0]}});
       closeModal();
       toast('✓ Propuesta enviada.');
       return;
     }
-    const body=JSON.stringify(promptData);
+    const expandedPrompts=ias.map(promptIa=>({...promptData,ia:promptIa}));
     if(editingId){
-      await sbFetch('prompts?id=eq.'+editingId,{method:'PATCH',body,prefer:'return=minimal'},true);
+      const selectedRow=_editRowCache.find(row=>row.id===editingId);
+      const existingIaRows=selectedRow ? await sbFetch(buildSamePromptQuery(selectedRow,'id,ia'),{headers:{'Range':'0-1000','Prefer':''}},false) : [];
+      const existingByIa=new Map((existingIaRows||[]).map(row=>[row.ia.toUpperCase(),row.id]));
+      const retainedIds=[];
+      const addedPrompts=[];
+      expandedPrompts.forEach(expanded=>{
+        const existingId=existingByIa.get(expanded.ia);
+        if(existingId) retainedIds.push({id:existingId,ia:expanded.ia});
+        else addedPrompts.push(expanded);
+      });
+      for(const retained of retainedIds){
+        await sbFetch('prompts?id=eq.'+retained.id,{method:'PATCH',body:JSON.stringify({...promptData,ia:retained.ia}),prefer:'return=minimal'},true);
+      }
+      if(addedPrompts.length) await sbFetch('prompts',{method:'POST',body:JSON.stringify(addedPrompts),prefer:'return=minimal'},true);
+      const removeIds=(existingIaRows||[]).filter(row=>!ias.includes(row.ia.toUpperCase())).map(row=>row.id);
+      if(removeIds.length) await sbFetch('prompts?id=in.('+removeIds.join(',')+')',{method:'DELETE',prefer:'return=minimal'},true);
       toast('✓ Entrada actualizada.');
       refreshNewPromptCount();
     } else {
-      await sbFetch('prompts',{method:'POST',body,prefer:'return=minimal'},true);
+      await sbFetch('prompts',{method:'POST',body:JSON.stringify(expandedPrompts),prefer:'return=minimal'},true);
       toast('✓ Entrada añadida.');
       // Update total count
       const c=parseInt(document.getElementById('totalCount').textContent.replace(/[^0-9]/g,''))||0;
-      document.getElementById('totalCount').textContent=(c+1).toLocaleString('es-ES');
+      document.getElementById('totalCount').textContent=(c+expandedPrompts.length).toLocaleString('es-ES');
       refreshNewPromptCount();
     }
     closeModal();
@@ -2112,7 +2163,7 @@ async function processImportBuffer(buffer,filename){
   try{
     let page=0, pageSize=1000, done=false;
     while(!done){
-      const data=await sbFetch('prompts?select=id,nombre,categoria,subcategoria,ia,prompt&order=id.asc',
+      const data=await sbFetch('prompts?select=id,nombre,categoria,subcategoria,ia,prompt,notas&order=id.asc',
         {headers:{'Range':page*pageSize+'-'+(page*pageSize+pageSize-1),'Prefer':''},prefer:''},true);
       if(!data||data.length===0){done=true;}
       else{existingPrompts.push(...data);
@@ -2137,7 +2188,15 @@ async function processImportBuffer(buffer,filename){
   }
   for(const update of plan.updates){
     try{
-      await sbFetch('prompts?id=eq.'+update.id,{method:'PATCH',body:JSON.stringify(update.prompt),prefer:'return=minimal'},true);
+      for(const retained of update.retainedUpdates||[{id:update.id,prompt:update.prompt}]){
+        await sbFetch('prompts?id=eq.'+retained.id,{method:'PATCH',body:JSON.stringify(retained.prompt),prefer:'return=minimal'},true);
+      }
+      if(update.additionalPrompts.length){
+        await sbFetch('prompts',{method:'POST',body:JSON.stringify(update.additionalPrompts),prefer:'return=minimal'},true);
+        added+=update.additionalPrompts.length;
+      }
+      const removeIds=update.removeIds||[];
+      if(removeIds.length) await sbFetch('prompts?id=in.('+removeIds.join(',')+')',{method:'DELETE',prefer:'return=minimal'},true);
       updated++;
     } catch(e){
       if(handleAuthError(e)) return;
